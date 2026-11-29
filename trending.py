@@ -30,6 +30,7 @@ def analyze_with_ai(name, desc, language):
         return {
             "summary_kr": f"(원본) {desc}",
             "why_trending": "AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다.",
+            "problem": "",
             "detail": "AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다."
         }
 
@@ -46,11 +47,13 @@ def analyze_with_ai(name, desc, language):
     (1, 2번 작성 규칙: 완결된 문장 대신 개조식 축약체로 씁니다. 명사형으로 끝내고(~함, ~용, ~기반, ~지원),
      널리 쓰이는 약어(LLM, GPU, API, CLI, OSS 등)를 적극 사용해 글자 수 안에 정보를 최대한 담으세요.
      예: "70B급 LLM을 4GB VRAM GPU에서 구동하는 추론 엔진")
-    3. Detail: 첨부 상세 리포트용. 무엇을 해결하고 어떻게 동작하는지, 실무 사용처, 포크(Fork) 시 파생할 수 있는 아이디어를 3~5문장으로.
+    3. Problem: 이 프로젝트를 만든 사람이 어떤 문제·불편을 풀려고 이 소스를 만들었는지 1~2문장. 원문 설명에서 읽히는 범위만 쓰고, 근거가 없으면 추측하지 말고 "원문상 확인 불가"라고 쓴다.
+    4. Detail: 첨부 상세 리포트용. 무엇을 해결하고 어떻게 동작하는지, 실무 사용처, 포크(Fork) 시 파생할 수 있는 아이디어를 3~5문장으로.
 
     출력 형식은 반드시 아래와 같이 해주세요:
     Summary: [요약 내용]
     WhyTrending: [트렌딩 이유]
+    Problem: [해결하려는 문제]
     Detail: [상세 설명]
     """
 
@@ -58,15 +61,17 @@ def analyze_with_ai(name, desc, language):
         response = ai_model.generate_content(prompt)
         text = response.text
 
-        # AI 응답 텍스트 파싱
-        summary_kr = text.split('Summary:')[1].split('WhyTrending:')[0].strip() if 'Summary:' in text else desc
-        why_trending = text.split('WhyTrending:')[1].split('Detail:')[0].strip() if 'WhyTrending:' in text else "분석 불가"
-        detail = text.split('Detail:')[1].strip() if 'Detail:' in text else "분석 불가"
+        # AI 응답 텍스트 파싱: "라벨:" 로 시작하는 구간을 다음 라벨 앞까지 읽는다
+        fields = {k: v.strip() for k, v in re.findall(
+            r'(Summary|WhyTrending|Problem|Detail):(.*?)(?=(?:Summary|WhyTrending|Problem|Detail):|\Z)', text, re.S)}
 
-        return {"summary_kr": summary_kr, "why_trending": why_trending, "detail": detail}
+        return {"summary_kr": fields.get('Summary') or desc,
+                "why_trending": fields.get('WhyTrending') or "분석 불가",
+                "problem": fields.get('Problem', ""),
+                "detail": fields.get('Detail') or "분석 불가"}
     except Exception as e:
         print(f"AI 분석 실패 ({name}): {e}")
-        return {"summary_kr": desc, "why_trending": "AI 분석 중 오류가 발생했습니다.", "detail": "AI 분석 중 오류가 발생했습니다."}
+        return {"summary_kr": desc, "why_trending": "AI 분석 중 오류가 발생했습니다.", "problem": "", "detail": "AI 분석 중 오류가 발생했습니다."}
 
 # ---------------------------------------------------------
 # 2. GitHub 크롤링 로직
@@ -132,6 +137,7 @@ def get_github_trending():
             "today_stars": today_stars,
             "summary_kr": ai_insight['summary_kr'],
             "why_trending": ai_insight['why_trending'],
+            "problem": ai_insight['problem'],
             "detail": ai_insight['detail']
         })
         print(f"[{name}] 크롤링 및 분석 완료")
@@ -252,6 +258,90 @@ def group_by_theme(data):
         return fallback()
 
 # ---------------------------------------------------------
+# 3-2. 하네스 엔지니어링 코너
+# ---------------------------------------------------------
+# 적용성 판단 기준이 되는 내 환경. 바뀌면 여기만 고친다.
+HARNESS_ENV = "Java/Maven, 사내 GitLab CI 게이트, Claude Code 다중 계정 환경"
+HARNESS_FITS = ("적용 가능", "참고만", "무관")
+
+def pick_harness(data):
+    """AI 코딩 에이전트 작업 환경(스킬·CLAUDE.md·훅·MCP·eval·병렬 에이전트) 관련 저장소만 골라 3줄씩 정리한다.
+
+    반환: [{"name", "what", "new", "fit", "fit_reason"}, ...] — 해당 없으면 [], AI 호출 실패/키 없음이면 None(코너 생략).
+    """
+    if not ai_model:
+        return None
+    by_name = {it['name'].lower(): it for it in data}
+    listing = "\n".join(f"- {it['name']}: {it['desc']}" for it in data)
+    prompt = f"""
+    다음은 오늘 GitHub 트렌딩 상위 프로젝트와 README 원문 설명입니다.
+    {listing}
+
+    이 중 AI 코딩 에이전트의 작업 환경(하네스)과 관련된 저장소만 고르세요.
+    범위: 스킬(SKILL.md), CLAUDE.md/AGENTS.md, 훅, MCP 서버, 에이전트 평가(eval), 병렬 에이전트/워크트리 도구.
+    범위에 걸치지 않으면 억지로 넣지 말고, 없으면 빈 배열을 돌려주세요.
+
+    고른 저장소마다 아래 4개 필드를 한국어로 짧게 쓰세요. 근거는 위 원문 설명뿐이며, 원문에 없는 내용은 추측하지 말고 "확인 불가"라고 쓰세요.
+    - what: 무엇을 하는가 (한 문장)
+    - new: 새로운 점 — 기존 방식과 다른 하네스 패턴이나 정책
+    - fit: {" / ".join(HARNESS_FITS)} 중 하나 — {HARNESS_ENV}에 바로 쓸 수 있는지
+    - fit_reason: fit의 이유 한 줄
+
+    반드시 아래 JSON만 출력하세요 (설명, 코드블록 금지):
+    {{"items": [{{"repo": "owner/repo", "what": "...", "new": "...", "fit": "...", "fit_reason": "..."}}]}}
+    """
+    try:
+        text = ai_model.generate_content(prompt).text
+        parsed = json.loads(text[text.index('{'):text.rindex('}') + 1])
+        picked = []
+        for row in parsed.get("items", []):
+            key = str(row.get("repo", "")).replace(' ', '').lower()
+            if key not in by_name or any(p['name'].lower() == key for p in picked):
+                continue
+            fit = str(row.get("fit", "")).strip()
+            picked.append({
+                "name": by_name[key]['name'],
+                "what": str(row.get("what", "")).strip(),
+                "new": str(row.get("new", "")).strip(),
+                "fit": fit if fit in HARNESS_FITS else "확인 불가",
+                "fit_reason": str(row.get("fit_reason", "")).strip(),
+            })
+        picked.sort(key=lambda p: by_name[p['name'].lower()]['rank'])
+        return picked
+    except Exception as e:
+        print(f"하네스 코너 생성 실패: {e}")
+        return None
+
+def make_harness_html(harness):
+    """메일 본문·첨부 공용. 레포 링크는 넣지 않는다 (load_history 가 링크 등장 순서를 순위로 읽기 때문)."""
+    if harness is None:
+        return ""
+    html = '<h3>🧰 하네스 엔지니어링 코너</h3>'
+    if not harness:
+        return html + '<p class="meta">오늘은 해당 없음</p>'
+    for h in harness:
+        html += f"""
+            <div style="padding: 10px 0; border-bottom: 1px solid #eaecef; font-size: 0.95em;">
+                <strong>{esc(h['name'])}</strong>
+                <div>1. 무엇을 하는가: {esc(h['what'])}</div>
+                <div>2. 새로운 점: {esc(h['new'])}</div>
+                <div>3. 내 환경 적용성: <strong>{esc(h['fit'])}</strong> — {esc(h['fit_reason'])}</div>
+            </div>
+        """
+    return html
+
+def make_harness_text(harness):
+    if harness is None:
+        return []
+    lines = ["", "■ 🧰 하네스 엔지니어링 코너"]
+    if not harness:
+        return lines + [" 오늘은 해당 없음"]
+    for h in harness:
+        lines += [f" {h['name']}", f"  1. 무엇을 하는가: {h['what']}", f"  2. 새로운 점: {h['new']}",
+                  f"  3. 내 환경 적용성: {h['fit']} — {h['fit_reason']}"]
+    return lines
+
+# ---------------------------------------------------------
 # 4. 리포트 생성 (HTML / 텍스트)
 # ---------------------------------------------------------
 def short(text, limit):
@@ -319,7 +409,7 @@ def change_label(item):
 def streak_label(item):
     return f"🔁 {item['streak']}일 연속" if item.get('streak', 1) >= 2 else ""
 
-def make_html_string(data, overview, themes, quiz):
+def make_html_string(data, overview, themes, quiz, harness):
     today = datetime.now().strftime("%Y-%m-%d")
 
     html_content = f"""
@@ -385,8 +475,11 @@ def make_html_string(data, overview, themes, quiz):
                 <div class="meta">{badges}⭐ 오늘 {esc(today_num(item['today_stars']))}</div>
                 <div class="sum">{esc(short(item['summary_kr'], 75))}</div>
                 <div class="why">🔥 {esc(short(item['why_trending'], 90))}</div>
+                {f'<div class="why">🧩 {esc(short(item["problem"], 110))}</div>' if item['problem'] else ''}
             </div>
             """
+
+    html_content += make_harness_html(harness)
 
     # 정답: 맨 아래에 둔다. <details>를 지원하는 클라이언트에서는 접혀 있고, Gmail 등에서는 펼쳐 보인다.
     answer_html = esc(quiz['a']).replace("\n", "<br>")
@@ -405,7 +498,7 @@ def make_html_string(data, overview, themes, quiz):
     """
     return html_content
 
-def make_detail_html(data, overview, themes):
+def make_detail_html(data, overview, themes, harness):
     """첨부/아카이브용 상세 리포트. 메일 본문과 달리 내용을 줄이지 않고 순위순으로 전부 담는다.
 
     load_history 가 '레포 링크 최초 등장 순서 = 순위'로 읽으므로, 순위순 배치와 제목 링크 구조를 유지해야 한다.
@@ -460,10 +553,12 @@ def make_detail_html(data, overview, themes):
                 <div class="orig">원문: {esc(item['desc'])}</div>
                 <div><span class="label">🎯 요약:</span> {esc(item['summary_kr'])}</div>
                 <div><span class="label">🔥 흥미 포인트:</span> {esc(item['why_trending'])}</div>
+                {f'<div><span class="label">🧩 해결하려는 문제:</span> {esc(item["problem"])}</div>' if item['problem'] else ''}
                 <div class="detail"><span class="label">📖 상세</span><br>{esc(item['detail'])}</div>
             </div>
         """
 
+    html_content += make_harness_html(harness)
     html_content += """
             <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
         </div>
@@ -472,7 +567,7 @@ def make_detail_html(data, overview, themes):
     """
     return html_content
 
-def make_text_string(data, overview, themes, quiz):
+def make_text_string(data, overview, themes, quiz, harness):
     """HTML을 못 보는 환경(알림 미리보기 등)용 텍스트 버전."""
     today = datetime.now().strftime("%Y-%m-%d")
     lines = [f"트렌딩 {today[5:]}", "(📎 전체 내용은 첨부파일에서 볼 수 있어요)", ""]
@@ -490,8 +585,11 @@ def make_text_string(data, overview, themes, quiz):
             lines.append(f" #{item['rank']} {item['name']}{extra} ({today_num(item['today_stars'])})")
             lines.append(f"    {short(item['summary_kr'], 75)}")
             lines.append(f"    🔥 {short(item['why_trending'], 90)}")
+            if item['problem']:
+                lines.append(f"    🧩 {short(item['problem'], 110)}")
             lines.append(f"    {item['link']}")
 
+    lines += make_harness_text(harness)
     lines += ["", "본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다."]
     # 정답은 빈 줄을 띄워 스크롤해야 보이게 한다
     lines += ["", "", "", "", "", "[정답] 오늘의 CS 질문", quiz['a']]
@@ -593,10 +691,12 @@ if __name__ == "__main__":
         annotate_changes(trending_data, load_history(today_str))
         overview, themes = group_by_theme(trending_data)
 
+        harness = pick_harness(trending_data)
+
         quiz = pick_quiz(datetime.now())
-        html_report = make_html_string(trending_data, overview, themes, quiz)
-        text_report = make_text_string(trending_data, overview, themes, quiz)
-        detail_report = make_detail_html(trending_data, overview, themes)
+        html_report = make_html_string(trending_data, overview, themes, quiz, harness)
+        text_report = make_text_string(trending_data, overview, themes, quiz, harness)
+        detail_report = make_detail_html(trending_data, overview, themes, harness)
         saved_path = save_as_html(detail_report)
         request_audio_overview(detail_report)
         # 리포트 저장은 이미 끝난 상태. 메일 실패는 워크플로우를 실패로 만들어 알림이 가게 한다.
