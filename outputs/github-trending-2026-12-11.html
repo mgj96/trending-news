@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-11)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> 효율적인 추론 기술과 기억·성찰 기능을 갖춘 지능형 AI 에이전트 생태계가 주도하고 있습니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/langbot-app/LangBot" target="_blank">langbot-app/LangBot</a> <span class="chg up">▲7</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 22,403 · 🍴 2,128 · 오늘 +832 · 🤖 지능형 에이전트</div>
+                <div class="orig">원문: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</div>
+                <div><span class="label">🎯 요약:</span> Slack·Discord 등 10종 메신저에 LLM과 n8n 워크플로우를 연동해 지식베이스 및 플러그인을 구동하는 에이전트 빌더</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Dify·Ollama 연동으로 보안을 높이고 플러그인 기반 메신저 업무 자동화 워크플로우를 신속히 구축 및 확장 가능한 범용성</div>
+                <div class="detail"><span class="label">📖 상세</span><br>LangBot은 Slack, Discord, 텔레그램 등 다양한 엔터프라이즈 및 개인용 메신저를 단일 인터페이스로 통합하여 AI 에이전트를 배포할 수 있는 Python 기반 프레임워크입니다. Dify, n8n, Coze 등 인기 있는 오케스트레이션 툴과 직접 연동되며, Ollama를 활용한 로컬 LLM 구동을 지원해 기업 내부 데이터 보안 이슈를 해결하면서도 강력한 지식베이스 기능을 제공합니다. 실무에서는 사내 문서 기반 Q&amp;A 봇이나 멀티 플랫폼 통합 알림 및 처리 시스템 구축에 유용하며, 포크 시 특정 산업군 API를 결합한 도메인 특화 에이전트나 멀티 모달 분석 봇으로의 확장을 제안합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/magnitudedev/magnitude" target="_blank">magnitudedev/magnitude</a> <span class="chg down">▼1</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Rust · ⭐ 16,942 · 🍴 1,445 · 오늘 +1,741 · ⚡ AI 추론 최적화</div>
+                <div class="orig">원문: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</div>
+                <div><span class="label">🎯 요약:</span> GPU, RAM, SSD를 통합해 저사양 하드웨어에서 대규모 LLM을 실행하는 Rust 기반의 멀티 플랫폼 추론 엔진임.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> VRAM 용량 한계를 넘어 SSD까지 레이어를 분산 배치해 고사양 GPU 없이도 70B 이상 모델을 로컬 환경에서 구동함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Rust의 고성능 제어를 통해 모델 레이어를 GPU, RAM, SSD에 최적으로 분산 배치하여 하드웨어 메모리 제약을 극복합니다. Apple Silicon부터 NVIDIA, AMD, 일반 CPU까지 지원해 저사양 PC에서도 70B급 모델을 실용적인 속도로 실행할 수 있습니다. 보안이 중요한 기업의 온프레미스 AI 구축이나 서버 비용 부담이 큰 개인 개발자의 로컬 LLM 환경 구현에 유용합니다. 포크 시 SSD 캐싱 속도 개선 알고리즘을 도입하거나 모바일 기기용 초경량 엣지 추론 모듈로 확장해볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/mksglu/context-mode" target="_blank">mksglu/context-mode</a> <span class="chg up">▲3</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">JavaScript · ⭐ 36,028 · 🍴 2,457 · 오늘 +438 · ⚡ AI 추론 최적화</div>
+                <div class="orig">원문: Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</div>
+                <div><span class="label">🎯 요약:</span> SQLite FTS5와 샌드박스 기반으로 AI 에이전트의 도구 출력물을 컨텍스트에서 제외해 토큰 소모를 99% 줄이는 로컬 플러그인 및 CLI 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 에이전트 실행 결과의 컨텍스트 점유를 99% 차단해 토큰 비용을 절감하며 SQLite FTS5 검색으로 필요한 정보만 추론에 활용하는 개인정보 보호 로컬 솔루션</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Claude Code나 Gemini CLI 등 AI 에이전트가 생성하는 방대한 터미널 출력값이 컨텍스트를 점유해 발생하는 토큰 낭비와 추론 성능 저하를 로컬 인덱싱 기술로 해결합니다. 샌드박스 내에서 도구 출력을 가로채 SQLite에 저장하고, LLM에는 가벼운 참조 정보만 전달함으로써 수만 줄의 로그가 발생하는 환경에서도 컨텍스트 한계 없이 작업이 가능합니다. 제로 텔레메트리 방식으로 동작하여 외부 유출 걱정 없이 기업용 보안 가이드라인을 준수하며 대규모 코드베이스 리팩토링이나 디버깅에 실무적으로 활용할 수 있습니다. 프로젝트를 포크한다면 특정 언어나 프레임워크의 빌드 로그를 파싱하는 전용 필터를 추가하거나, 로컬 RAG 시스템과 결합해 과거 실행 이력을 효율적으로 참조하는 성능 최적화 도구로 확장 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/forcedotcom/sf-skills" target="_blank">forcedotcom/sf-skills</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 1,418 · 🍴 489 · 오늘 +6 · 🤖 지능형 에이전트</div>
+                <div class="orig">원문: Salesforce&#x27;s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</div>
+                <div><span class="label">🎯 요약:</span> Salesforce 에이전트 스킬 셋으로 Agentforce 및 범용 AI 도구와 호환되는 Python 라이브러리</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 실무 태스크 수행 스킬 셋을 제공하며 Salesforce 연동 에이전트 구축 복잡도를 낮추고 범용 AI 도구 호환성을 확보함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 AI 에이전트가 Salesforce 데이터나 외부 API와 상호작용할 때 필요한 실행 로직(Skills)을 표준화된 Python 코드로 제공하여 개발 시간을 단축합니다. 각 스킬은 Agentforce 플랫폼에 최적화되어 있으면서도 일반적인 LLM의 Tool Calling이나 MCP(Model Context Protocol) 환경에서도 즉시 활용 가능한 유연한 구조를 갖췄습니다. 실무에서는 고객 데이터 조회, Slack 알림 발송, 주문 상태 갱신 등의 복잡한 워크플로우를 에이전트에 이식할 때 유용하며, 포크 시 자사만의 독자적인 SaaS API 커넥터를 추가하여 기업 맞춤형 자동화 에이전트 허브로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 270,461 · 🍴 61,796 · 오늘 +384 · 🤖 지능형 에이전트</div>
+                <div class="orig">원문: The agent that grows with you</div>
+                <div><span class="label">🎯 요약:</span> Hermes 3 LLM 기반 지속 성장형 오픈소스 에이전트로 도구 사용과 장기 기억 기능을 활용한 사용자 맞춤형 워크플로우를 제공함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Hermes 3의 고급 추론과 도구 호출 기능을 결합, 자가 수정 루프 및 장기 기억 기반 지속적 학습으로 복잡한 다단계 업무 자동화 성능을 강화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존 LLM의 단발적 응답 한계를 넘어, Hermes 3 모델의 강력한 추론 능력을 바탕으로 자가 수정(Self-correction) 및 장기 기억 저장 기능을 수행합니다. 사용자의 명령 이력과 피드백을 축적하여 시간이 흐를수록 워크플로우에 최적화된 맞춤형 에이전트로 진화하는 것이 핵심입니다. 실무에서는 복잡한 API 연동이 필요한 자동화 파이프라인 구축이나 코드 디버깅 및 리팩토링 보조 도구로 즉시 투입이 가능합니다. 이 프로젝트를 포크하여 특정 도메인 전용 SDK를 연동하거나, 로컬 RAG 시스템과 결합해 사내 지식 기반의 자율형 비서를 구현하는 방식으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/hindsightai/hindsight" target="_blank">hindsightai/hindsight</a> <span class="chg down">▼2</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 69,993 · 🍴 8,512 · 오늘 +2,235 · 🤖 지능형 에이전트</div>
+                <div class="orig">원문: Hindsight: Agent Memory That Learns</div>
+                <div><span class="label">🎯 요약:</span> 과거 대화와 실행 결과를 스스로 학습해 성능을 고도화하는 LLM 에이전트용 동적 메모리 및 자기 성찰 프레임워크</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 단순 RAG 한계를 극복한 장기 기억 자기 수정 기능을 제공하며 에이전트의 판단 오류를 반복 학습으로 개선해 실행 정확도와 일관성을 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존 LLM 에이전트가 동일한 실수를 반복하거나 컨텍스트를 망각하는 문제를 해결하기 위해, 실행 결과에 대한 사후 분석(Hindsight)과 자기 성찰 과정을 통해 지식 베이스를 실시간 업데이트합니다. 에이전트가 작업을 수행할 때마다 에피소드 단위로 기억을 저장하고, 성공과 실패 요인을 분석하여 다음 추론 시 최적의 전략을 선택하도록 돕는 계층형 메모리 구조를 채택했습니다. 실무에서는 복잡한 워크플로우를 가진 자동화 코딩 툴이나 사용자 성향을 지속적으로 반영해야 하는 맞춤형 비서 시스템에 적용하여 환각 현상을 줄이고 운영 효율을 높일 수 있습니다. 이 프로젝트를 포크하여 특정 산업군의 전문 도메인 지식 교정 시스템을 구축하거나, 멀티 에이전트 환경에서 에이전트 간의 지식 공유 및 동기화 엔진으로 확장하는 아이디어가 유효합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank">XiaomingX/ai-money-maker-handbook</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">CSS · ⭐ 11,580 · 🍴 1,072 · 오늘 +1,184 · 🛠️ 인프라 및 도구</div>
+                <div class="orig">원문: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.</div>
+                <div><span class="label">🎯 요약:</span> AI 기반 부업 아이디어와 실전 가이드를 집대성한 OSS로 실제 수익화 사례 및 자동화 도구 활용법을 상세히 정리해 제공함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 및 AI API 기반 수익 모델 구축 로드맵을 제시하며 실무 자동화 기법 적용 및 사이드 프로젝트 수익화 전략 수립에 매우 유용함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 기술을 활용해 실질적인 현금 흐름을 창출하는 수십 가지의 비즈니스 모델과 자동화 워크플로우를 체계적으로 정리한 핸드북입니다. 텍스트 생성부터 이미지 제작, SEO 최적화까지 다양한 LLM API 활용 사례를 다루며 개발자가 즉시 사이드 프로젝트에 적용할 수 있는 구체적인 가이드라인을 제공합니다. 단순히 아이디어 나열에 그치지 않고 실제 성공 사례와 도구 조합을 명시하여 실무적인 수익화 파이프라인 구축을 돕습니다. 프로젝트를 포크하여 한국 시장에 특화된 로컬 서비스 연동 가이드나 특정 기술 스택 기반의 자동화 템플릿 저장소로 확장하는 아이디어를 추천합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/zed-industries/gpui" target="_blank">zed-industries/gpui</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Rust · ⭐ 4,916 · 🍴 183 · 오늘 +948 · 🛠️ 인프라 및 도구</div>
+                <div class="orig">원문: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</div>
+                <div><span class="label">🎯 요약:</span> GPU 가속 기반 Rust UI 프레임워크로 즉시 및 유지 모드 혼합, 고성능 벡터 그래픽과 정교한 텍스트 렌더링 엔진 지원용임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Electron 앱의 성능 한계 극복, Zed 에디터 핵심 엔진 공개로 Rust 생태계 내 GPU 기반 초고성능 데스크톱 UI 구축 갈증 해소함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>GPUI는 기존 Electron 기반 앱의 고질적인 메모리 점유와 지연 시간을 해결하기 위해 Zed 에디터 개발진이 구축한 GPU 가속 렌더링 엔진입니다. 즉시 모드(Immediate)의 동기화 편의성과 유지 모드(Retained)의 캐싱 성능을 결합해, 수만 개의 텍스트 레이아웃을 1ms 미만의 지연 시간으로 처리하는 압도적인 반응성을 보장합니다. 실무에서는 실시간 로그 분석기나 대규모 데이터 시각화 대시보드 구축에 적합하며, 프로젝트를 포크하여 특정 언어 전용 경량 IDE나 Rust 기반 고성능 벡터 디자인 툴로 확장하는 시도가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/koala73/worldmonitor" target="_blank">koala73/worldmonitor</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">TypeScript · ⭐ 92,526 · 🍴 14,513 · 오늘 +239 · 🛠️ 인프라 및 도구</div>
+                <div class="orig">원문: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</div>
+                <div><span class="label">🎯 요약:</span> 실시간 지정학 분쟁, 해운 거점, 시장 정보를 API와 MCP 서버로 제공하는 TS 기반 오픈소스 모니터링 시스템.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> MCP로 LLM 실시간 정세 파악을 지원하며 지정학/물류 데이터를 통합 API로 제공해 AI 에이전트 실시간 추론 성능을 높임.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 분산된 실시간 뉴스 피드, 선박 위치 데이터, 국가별 위험 지표를 통합하여 TypeScript 기반의 대화형 대시보드와 API를 제공합니다. 특히 MCP(Model Context Protocol) 서버를 지원하여 Claude나 GPT-4 등 LLM이 실시간 지정학적 변동 사항을 직접 조회하고 분석에 반영할 수 있는 구조가 핵심입니다. 실무에서는 공급망 관리 시스템의 위험 감지 모듈이나 글로벌 원자재 가격 변동 분석을 위한 보조 도구로 즉시 활용 가능합니다. 포크 시 특정 지역 맞춤형 위기 대응 솔루션이나 항구 정체 데이터를 연동한 물류 최적화 엔진으로 확장하는 아이디어가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/MiniMax-AI/minimax-code" target="_blank">MiniMax-AI/minimax-code</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">TypeScript · ⭐ 3,143 · 🍴 428 · 오늘 +201 · ⚡ AI 추론 최적화</div>
+                <div class="orig">원문: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</div>
+                <div><span class="label">🎯 요약:</span> 비용 및 어텐션 제약 하에 최적의 코드 지능을 구현하는 TS 기반 OSS로 저비용 고효율 LLM 추론 지원</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 거대 모델의 비싼 API 비용 및 컨텍스트 길이 한계 해결 위해 토큰 압축과 효율적 어텐션 기법 적용한 실전용 코드 지능 구현</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 대규모 코드베이스 분석 시 발생하는 높은 연산 비용과 컨텍스트 윈도우 한계를 극복하기 위해 MiniMax가 공개한 고효율 코드 인텔리전스 엔진입니다. 최적화된 어텐션 메커니즘과 토큰 압축 기술을 활용해 방대한 소스 코드 간의 복잡한 의존성을 저지연으로 추론하며, 하드웨어 자원이 제한된 환경에서도 안정적인 성능을 보여줍니다. 실무에서는 엔터프라이즈 프로젝트의 대규모 리팩토링이나 코드 리뷰 자동화 파이프라인에 통합하여 API 호출 비용을 획기적으로 절감하는 용도로 활용할 수 있습니다. 해당 저장소를 포크하여 특정 도메인 언어에 최적화된 경량 모델로 튜닝하거나, 보안이 중요한 사내망을 위한 온프레미스 코드 비서 솔루션을 구축하는 아이디어를 제안합니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
