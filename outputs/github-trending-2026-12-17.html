@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-17)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> AI 에이전트 실무 기술 고도화와 고성능 Rust 기반 시스템 구현 프로젝트가 트렌드를 주도하고 있습니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/openai/plugins" target="_blank">openai/plugins</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">JavaScript · ⭐ 10,044 · 🍴 1,249 · 오늘 +621 · 🤖 AI 에이전트 및 실무</div>
+                <div class="orig">원문: OpenAI Plugins</div>
+                <div><span class="label">🎯 요약:</span> ChatGPT 외부 API 연동으로 실시간 데이터 조회 및 작업 실행을 돕는 플러그인 개발 공식 매니페스트 명세와 JS 기반의 참조 구현 예시 모음임.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 정보 단절 해결 및 API 연동으로 실시간 기능과 워크플로우를 확장하는 AI 에이전트 표준을 제시해 ChatGPT 기반 서비스 생태계 선점 기회를 제공함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>ChatGPT가 훈련 데이터 시점의 한계를 넘어 실시간 검색, 예약, 데이터 분석 등 타사 서비스와 직접 상호작용하도록 OpenAPI 사양 기반의 인터페이스를 제공합니다. 개발자는 ai-plugin.json 파일로 매니페스트를 정의하여 LLM이 프롬프트 맥락에 맞는 API를 스스로 선택하고 호출하게 유도하며, 사내 지식 베이스 통합이나 워크플로우 자동화 도구 구축에 즉시 활용할 수 있습니다. 프로젝트를 포크하여 특정 산업군에 맞춘 전용 API 게이트웨이를 설계하거나, 여러 플러그인을 조합해 복잡한 비즈니스 로직을 처리하는 독자적인 멀티스텝 AI 에이전트 레이어로 확장하는 아이디어가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/danieldaeschle/rusty-teams" target="_blank">danieldaeschle/rusty-teams</a> <span class="chg up">▲8</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Rust · ⭐ 2,582 · 🍴 292 · 오늘 +830 · ⚙️ 고성능 시스템 및 인프라</div>
+                <div class="orig">원문: A fast, native Microsoft Teams chat client.</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 MS Teams 클라이언트로 Electron 대비 압도적 메모리 효율 및 빠른 UI 응답 구현</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Electron 기반 리소스 점유를 Rust OSS 특유의 최적화로 해결하며 저사양 기기용 고효율 네이티브 UI를 지원</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 Electron 기반의 무거운 공식 클라이언트를 대신해 Rust의 높은 메모리 효율성과 네이티브 시스템 접근 권한을 활용합니다. 수백 MB에 달하는 RAM 사용량을 획기적으로 줄이면서 실시간 채팅과 알림 기능을 수행하며, 특히 리소스가 제한된 개발 환경에서 성능 저하 없는 멀티태스킹을 가능하게 합니다. 기업용 협업 도구의 시스템 부하를 최소화하려는 개발자들에게 유용하며, 포크 시 특정 팀/채널 모니터링 전용 대시보드나 CLI 기반의 업무 자동화 워크플로우 도구로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/heygen-com/hyperframes" target="_blank">heygen-com/hyperframes</a> <span class="chg down">▼1</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">TypeScript · ⭐ 108,501 · 🍴 10,140 · 오늘 +2,126 · 🛠️ AI 기반 개발 및 미디어 도구</div>
+                <div class="orig">원문: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</div>
+                <div><span class="label">🎯 요약:</span> HeyGen의 OSS AI 비디오 에디터로 HTML 레이아웃을 Claude 연동 기반의 MP4로 자동 렌더링 및 편집하는 TypeScript 기반의 영상 제작 도구.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> HTML/CSS 기반 영상 렌더링 및 Claude 등 LLM 결합으로 복잡한 영상 편집을 자동화하며 웹 기술 중심의 고효율 비디오 제작 파이프라인 구축을 지원함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 수동 영상 편집의 한계를 넘어 HTML/CSS로 레이아웃을 설계하고 TypeScript 코드로 프레임을 제어하여 MP4로 변환하는 방식을 취합니다. Claude Code나 Codex와 연동하여 자연어 명령만으로 레이어를 조정하거나 텍스트를 수정하는 등 코드 기반의 영상 제작 자동화를 실현합니다. 실무에서는 대량의 개인화 마케팅 영상 생성이나 데이터 대시보드를 비디오 리포트로 자동 변환하는 워크플로우에 즉시 투입할 수 있습니다. 이를 포크하여 실시간 API 데이터를 시각화 영상으로 송출하는 대시보드 자동화 도구나 소셜 미디어용 숏폼 콘텐츠 생성 전용 엔진으로 확장하는 아이디어가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">shanraisshan/claude-code-best-practice</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">HTML · ⭐ 71,233 · 🍴 7,020 · 오늘 +899 · 🤖 AI 에이전트 및 실무</div>
+                <div class="orig">원문: from vibe coding to agentic engineering - practice makes claude perfect</div>
+                <div><span class="label">🎯 요약:</span> Claude Code 기반 에이전틱 엔지니어링 실무 프롬프트 및 MCP 활용 컨텍스트 최적화 기법을 집대성한 가이드북</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 단순 문답형 바이브 코딩 한계를 넘어 MCP와 컨텍스트 캐싱 등 최신 Claude API 기능을 활용한 전문적 개발 생산성 극대화 방법론 제시</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 리포트는 Claude Code CLI와 MCP(Model Context Protocol)를 연동해 자율적인 에이전틱 엔지니어링 워크플로우를 구축하는 체계적인 가이드를 제공합니다. 대규모 코드베이스 환경에서 컨텍스트 캐싱을 통해 토큰 비용을 절감하고 추론 속도를 높이는 실전 프롬프트 엔지니어링 패턴과 자동화 스크립트를 포함하고 있습니다. 개발팀은 이를 활용해 복잡한 레거시 코드의 리팩토링이나 테스트 코드 자동 생성 시스템을 구축할 수 있으며, 포크 시 사내 전용 MCP 서버와 결합한 맞춤형 AI 개발 도구로 확장하기 용이합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills</a> <span class="chg up">▲4</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Shell · ⭐ 349,541 · 🍴 29,681 · 오늘 +1,313 · 🤖 AI 에이전트 및 실무</div>
+                <div class="orig">원문: Skills for Real Engineers. Straight from my .agents directory.</div>
+                <div><span class="label">🎯 요약:</span> LLM 에이전트용 TypeScript 타입 체크, 테스트 구동 및 파일 시스템 조작 자동화용 실전 셸 스크립트 기반 스킬 셋</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 에이전트가 TS 타입 검사나 복잡한 CLI 명령을 직접 실행하도록 돕는 MCP 호환 실무 최적화 도구 및 Matt Pocock의 노하우 모음집</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 에이전트가 복잡한 코드베이스에서 단순 텍스트 생성을 넘어, 실제 개발 환경의 셸 명령어를 실행하여 타입 오류를 검증하거나 테스트를 수행하지 못하는 한계를 해결합니다. `tsc`나 `vitest` 같은 CLI 도구를 에이전트가 호출 가능한 &#x27;스킬&#x27; 형태로 패키징하여, Claude Desktop이나 Cursor가 직접 코드를 수정하고 검증까지 마칠 수 있게 합니다. 실무에서는 대규모 리팩토링 시 에이전트에게 타입 체크 자동화를 맡겨 휴먼 에러를 줄이는 용도로 활용 가능하며, 포크 시 Python의 `pyright`나 Rust의 `cargo check` 등 타 언어용 진단 도구를 추가해 커스텀 에이전트 스킬셋으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <span class="chg down">▼5</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Python · ⭐ 17,859 · 🍴 3,132 · 오늘 +2,615 · 🤖 AI 에이전트 및 실무</div>
+                <div class="orig">원문: Autonomous Hacking Agent for Red Team</div>
+                <div><span class="label">🎯 요약:</span> Python 기반 LLM 자율 에이전트로 레드팀 모의 해킹을 자동화하며 타겟 정찰부터 침투 시나리오까지 지능적으로 수행하는 보안 도구임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 수동 펜테스팅의 시간적 한계를 LLM 추론으로 해결하고 복잡한 취약점 체이닝 및 다단계 공격 시나리오를 자동 생성 및 실행하는 혁신성임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>LLM이 정찰 데이터(Nmap 등)를 실시간 분석해 최적의 공격 벡터를 선정하고, Metasploit 같은 외부 CLI 도구를 직접 제어하며 침투를 시도합니다. 단순 스크립트 실행을 넘어 시스템 응답에 따라 전략을 수정하는 동적 추론 모델을 통해 기업의 보안 취약점 점검 생산성을 극대화합니다. 실무에서는 내부망 침투 테스트의 초기 정찰 및 반복적인 페이로드 테스트 자동화에 활용 가능하며, 보안 관제 시스템의 대응 속도 평가용으로도 적합합니다. 소스코드를 포크하여 특정 산업군(OT/IoT) 전용 공격 RAG를 구축하거나, CI/CD 파이프라인 내 자율 보안 회귀 테스트 봇으로 확장해 볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/Zaneris/passenger" target="_blank">Zaneris/passenger</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">C# · ⭐ 1,878 · 🍴 136 · 오늘 +521 · 🛠️ AI 기반 개발 및 미디어 도구</div>
+                <div class="orig">원문: An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.</div>
+                <div><span class="label">🎯 요약:</span> Avalonia 기반 C# IDE로 Roslyn, Hot Reload 및 AI 에이전트용 MCP 서버를 탑재함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> VS 대안의 가벼운 다중OS 환경과 Hot Reload 디버거 및 AI 에이전트 연동용 MCP 서버로 개발 생산성을 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존 IDE의 무거운 실행 환경을 탈피하여 Avalonia와 Roslyn 기반의 가벼운 크로스플랫폼 C# 개발 환경을 제공합니다. 독자적인 디버거와 Hot Reload 기능을 통해 UI 개발 생산성을 높였으며, CPU/메모리 프로파일러를 내장하여 코드 최적화까지 한 곳에서 가능합니다. 특히 MCP(Model Context Protocol) 서버를 탑재해 Claude 등 외부 AI 에이전트가 소스 코드를 직접 분석하고 수정하는 차세대 AI 협업 환경을 구축했습니다. 이를 포크하여 특정 도메인 전용 로우코드 에디터나 보안이 강화된 사내 전용 AI 코딩 툴 등으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/horizon-rust/horizon" target="_blank">horizon-rust/horizon</a> <span class="chg down">▼4</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Rust · ⭐ 14,794 · 🍴 2,602 · 오늘 +1,040 · ⚙️ 고성능 시스템 및 인프라</div>
+                <div class="orig">원문: Minecraft 26.3 rewritten in Rust.</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 마인크래프트 26.3 호환 클라이언트 및 엔진. WGPU 활용한 고성능 렌더링 및 메모리 안전성 극대화함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> JVM 한계 극복 위한 고성능 Rust 리라이트. 복잡한 복셀 엔진 및 프로토콜 구현 예제로 가치 높음. OSS 게임 엔진 학습용 최적임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존 Java 기반 마인크래프트의 GC 부하와 메모리 오버헤드 문제를 Rust의 제로 비용 추상화와 직접적인 메모리 제어로 해결합니다. WGPU API를 통해 크로스 플랫폼 GPU 가속을 지원하며, 대규모 복셀 데이터의 청크 로딩과 렌더링을 병렬 처리 최적화로 구현했습니다. 실무적으로는 고성능 샌드박스 게임의 기반 엔진이나 복잡한 네트워크 프로토콜 처리 시스템의 참조 모델로 활용할 수 있습니다. 프로젝트를 포크하여 독자적인 모딩 API를 설계하거나, VR/AR 환경에 최적화된 경량 복셀 렌더링 엔진으로 확장하는 아이디어가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/jamwithai/production-agentic-rag-course" target="_blank">jamwithai/production-agentic-rag-course</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 10,878 · 🍴 2,352 · 오늘 +170 · 🤖 AI 에이전트 및 실무</div>
+                <div class="orig">원문: 상세 설명이 제공되지 않은 프로젝트입니다.</div>
+                <div><span class="label">🎯 요약:</span> (원본) 상세 설명이 제공되지 않은 프로젝트입니다.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/vllm-project/vllm-ascend" target="_blank">vllm-project/vllm-ascend</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 3,354 · 🍴 3,055 · 오늘 +6 · ⚙️ 고성능 시스템 및 인프라</div>
+                <div class="orig">원문: Community maintained hardware plugin for vLLM on Huawei Ascend</div>
+                <div><span class="label">🎯 요약:</span> 화웨이 Ascend NPU 기기에서 vLLM 기반 고성능 LLM 추론을 지원하며 커뮤니티가 유지 관리하는 전용 하드웨어 가속 플러그인</div>
+                <div><span class="label">🔥 흥미 포인트:</span> NVIDIA GPU 수급난 속 대안인 화웨이 Ascend NPU에서 vLLM 최적화 기능을 구현해 AI 인프라 선택지를 확장함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 CUDA 환경에 편중되었던 vLLM을 화웨이 Ascend NPU(CANN 기반) 환경으로 확장하여 AI 추론 시장의 하드웨어 다양성을 확보합니다. Ascend 910B 칩셋 등에서 PagedAttention과 같은 vLLM의 핵심 최적화 커널을 구현해 NVIDIA H100의 대안으로 고성능 LLM 서빙 환경을 구축할 수 있게 합니다. 특히 NVIDIA GPU 도입이 제한적인 특정 지역이나 엔터프라이즈 환경에서 기존 vLLM API를 그대로 유지하며 인프라를 전환할 수 있다는 실무적 이점이 큽니다. 해당 코드를 포크하여 국산 NPU 전용 백엔드를 설계하거나 Ascend 전용 양자화(INT8/FP8) 기법을 추가하는 방향으로 확장 아이디어를 얻을 수 있습니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
