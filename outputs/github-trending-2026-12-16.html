@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-16)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> LLM 에이전트 고도화를 위한 도구 생태계와 Rust 기반 고성능 대체 클라이언트들이 트렌드를 주도하고 있습니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 16,808 · 🍴 2,968 · 오늘 +1,685 · 💡 산업 특화 AI 응용 기술</div>
+                <div class="orig">원문: Autonomous Hacking Agent for Red Team</div>
+                <div><span class="label">🎯 요약:</span> LLM 기반 지능형 침투 테스트 수행 및 자율적 보안 공격 시나리오를 설계하고 실행하는 파이썬 기반의 레드팀 자동화 도구임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 추론으로 수동 취약점 분석을 자동화하고 복합 공격 체인을 지능적으로 형성해 레드팀의 인적 리소스 소모 및 운영 복잡성 문제를 해결함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>LLM의 논리적 추론 능력을 활용하여 정찰부터 취약점 탐색, 권한 상승까지의 공격 시나리오를 스스로 계획하고 실행하는 프레임워크입니다. 기존의 단순 스크립트 방식과 달리 타겟 시스템의 반응에 따라 공격 경로를 동적으로 수정하며, Nmap 등 다양한 오픈소스 보안 툴을 API 형태로 제어하여 통합적인 침투 테스트를 수행합니다. 실무에서는 CI/CD 파이프라인에 연동하여 상시적인 보안 취약점 점검을 자동화하거나, Red Team 운영 시 반복적인 기초 분석 작업을 대체하는 용도로 활용 가능합니다. 프로젝트를 포크한다면 특정 기업의 내부 망 구조에 최적화된 로컬 LLM 모델을 연동하거나, EDR 탐지 우회(Evasion)를 위한 페이로드 생성 로직을 강화하는 방향으로 고도화할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/heygen-com/hyperframes" target="_blank">heygen-com/hyperframes</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">TypeScript · ⭐ 107,434 · 🍴 10,130 · 오늘 +3,193 · 💡 산업 특화 AI 응용 기술</div>
+                <div class="orig">원문: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</div>
+                <div><span class="label">🎯 요약:</span> HTML/TS 기반 AI 비디오 에디터 OSS. Claude Code 연동으로 코드 기반 영상 편집 및 MP4 렌더링 지원하는 HeyGen의 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 프롬프트 기반 HTML 코딩으로 영상 자동 생성. 수동 편집 없이 AI 에이전트 워크플로우로 고품질 MP4 렌더링 및 편집 자동화 구현</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존의 수동 UI 기반 영상 편집 대신 HTML과 TypeScript 코드로 동적 비디오를 생성하고 MP4로 렌더링하는 워크플로우를 제공합니다. Claude Code와 연동하여 자연어 프롬프트만으로 복잡한 자막, 효과, 레이아웃을 코딩하고 즉시 영상화할 수 있는 점이 핵심입니다. 마케팅용 맞춤형 광고 자동 생성이나 데이터 시각화 리포트의 영상화 등 프로그래밍 방식의 대량 영상 제작에 최적화되어 있습니다. 이를 포크하여 특정 도메인에 특화된 자동화 비디오 에이전트나 실시간 웹 스트리밍 오버레이 생성 도구로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Python · ⭐ 273,233 · 🍴 62,607 · 오늘 +672 · 🤖 AI 에이전트 및 프레임워크</div>
+                <div class="orig">원문: The agent that grows with you</div>
+                <div><span class="label">🎯 요약:</span> 사용자 상호작용 기반 진화 및 정교한 도구 호출로 복합 태스크를 수행하는 Hermes LLM용 오픈소스 자율형 에이전트 프레임워크</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 고정된 모델 한계를 넘어 사용자 피드백 기반 진화 구조와 Hermes-3의 강력한 함수 호출 능력을 결합해 에이전트 실무 수행력을 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>단순한 챗봇을 넘어 사용자 피드백을 실시간 학습 데이터로 활용해 성능이 점진적으로 개선되는 &#x27;성장형&#x27; 구조를 채택하여 LLM의 정체 문제를 해결합니다. Hermes-3 모델의 정교한 함수 호출(Function Calling) 기능을 활용해 외부 API 연동 및 멀티스텝 워크플로우를 자율적으로 완수하며, 특히 오픈소스 기반이라 로컬 인프라에서도 보안 걱정 없이 구동할 수 있습니다. 실무에서는 복잡한 코드 생성 및 디버깅 자동화나 개인화된 데이터 분석 비서로 즉시 투입이 가능하며, 특정 도메인(법률, 의료 등)의 특화된 피드백 루프를 적용해 전문 분야별 맞춤형 에이전트로 포크하여 확장하기에 용이합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/horizon-rust/horizon" target="_blank">horizon-rust/horizon</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Rust · ⭐ 14,294 · 🍴 2,570 · 오늘 +1,216 · 🛠️ 고성능 클라이언트 및 도구</div>
+                <div class="orig">원문: Minecraft 26.3 rewritten in Rust.</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 마인크래프트 재구현 OSS로 GC 지연 없는 고성능 게임 엔진 구조와 메모리 안전성을 극대화한 신규 클라이언트 구현체임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Java 기반 원작의 GC 부하를 해결하고 Rust의 소유권 모델로 메모리 최적화 및 멀티코어 병렬 렌더링 성능을 극대화한 시도가 주목받음</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Java 기반 마인크래프트의 고질적인 문제인 GC(Garbage Collection) 스톱 현상과 메모리 오버헤드를 Rust의 무소유권 시스템을 통해 근본적으로 해결합니다. 청크 데이터 처리와 렌더링 파이프라인에 멀티스레딩 아키텍처를 도입하여 병목 현상을 최소화하고 저사양 하드웨어에서도 안정적인 60FPS 이상의 출력을 지원합니다. 대규모 보셀(Voxel) 데이터를 다루는 고성능 엔진 설계 및 복잡한 상태 관리 패턴을 학습하기 위한 실무 레퍼런스로 가치가 높습니다. 해당 코드를 포크하여 실시간 Ray-tracing 셰이더를 통합하거나, WASM으로 빌드하여 웹 브라우저 환경에서 구동되는 고성능 샌드박스 게임으로 확장하는 아이디어를 실현해 볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">twobirdsfly/Hentai-Park</a> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">TypeScript · ⭐ 17,951 · 🍴 2,083 · 오늘 +2,654 · 🛠️ 고성능 클라이언트 및 도구</div>
+                <div class="orig">원문: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</div>
+                <div><span class="label">🎯 요약:</span> 이미지, 비디오, ASMR 등 파편화된 성인용 리소스를 통합 검색하고 오프라인 감상이 가능한 TypeScript 기반 크로스 플랫폼 오픈소스 클라이언트</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 다양한 외부 리소스를 연동하는 크롤링 아키텍처와 로컬 암호화 저장 기반 프라이버시 보호 기술, 멀티 플랫폼 대응 고도화 UI 설계 기법</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 산재한 여러 미디어 플랫폼을 단일 API로 통합하여 검색, 스트리밍, 오프라인 다운로드를 하나의 인터페이스에서 제공합니다. TypeScript를 활용해 이미지 뷰어, 비디오 플레이어, 소설 리더 등 매체별 특화 UI를 일관성 있게 구현했으며, 민감한 데이터 보호를 위해 로컬 암호화 및 스텔스 모드를 지원합니다. 실무적으로는 복수의 웹 사이트에서 데이터를 효율적으로 파싱하고 관리하는 아키텍처를 학습하기 좋으며, 특히 크로스 플랫폼 대응을 위한 최적화 기법이 담겨 있습니다. 이를 Fork 하여 논문 아카이브나 뉴스 통합 큐레이션 서비스로 응용하거나, Web3 기반의 분산형 콘텐츠 배포 시스템과 연동하는 아이디어로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/obra/superpowers" target="_blank">obra/superpowers</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Shell · ⭐ 338,791 · 🍴 30,219 · 오늘 +588 · 🤖 AI 에이전트 및 프레임워크</div>
+                <div class="orig">원문: An agentic skills framework &amp; software development methodology that works.</div>
+                <div><span class="label">🎯 요약:</span> LLM 에이전트용 스킬 프레임워크와 에이전틱 방법론을 셸 기반으로 구현해 개발 효율을 높인 프로젝트임.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 단순 AI 코딩 보조를 넘어 실무 스킬 셋과 워크플로우를 제공해 LLM 에이전트의 복잡한 개발 수행 능력을 상향 평준화함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>LLM이 코드 작성뿐만 아니라 파일 구조 탐색, 테스트 실행, Git 작업 등 실질적인 개발 환경과 상호작용하도록 돕는 셸 기반 스킬 셋을 제공합니다. 에이전트가 사용 가능한 도구를 명확히 정의하고 실무에 바로 적용 가능한 개발 방법론을 결합하여, AI의 할루시네이션(환각)을 억제하고 대규모 코드 수정 시의 정확도를 대폭 향상시킵니다. CI/CD 파이프라인에 통합해 자동 버그 수정이나 성능 프로파일링 에이전트로 활용할 수 있으며, 특정 언어나 사내 프레임워크에 특화된 커스텀 스킬을 추가하여 독자적인 소프트웨어 엔지니어링 에이전트로 확장하기에 매우 용이합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/mksglu/context-mode" target="_blank">mksglu/context-mode</a> <span class="meta">🔁 7일 연속</span></div>
+                <div class="meta">JavaScript · ⭐ 41,433 · 🍴 2,739 · 오늘 +968 · 🤖 AI 에이전트 및 프레임워크</div>
+                <div class="orig">원문: Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</div>
+                <div><span class="label">🎯 요약:</span> SQLite FTS5 검색 및 샌드박싱으로 도구 출력을 관리해 LLM 컨텍스트를 99% 절감하는 로컬 CLI 코딩 에이전트용 오픈소스 플러그인</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 에이전트 로그가 컨텍스트를 점유하는 문제를 SQLite FTS5 검색으로 최적화하며 데이터 유출 우려 없는 제로 텔레메트리 로컬 환경을 구현함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>코딩 에이전트가 실행한 도구의 방대한 출력값이 LLM의 컨텍스트 윈도우를 점유하여 발생하는 비용 상승과 토큰 한계 문제를 해결합니다. 모든 출력을 SQLite FTS5 엔진에 로컬 저장하고 에이전트가 검색을 통해 필요한 부분만 참조하게 유도하여, 실제 컨텍스트 주입 데이터양을 99%까지 줄이는 구조입니다. Claude Code나 Gemini CLI 등 다양한 환경에서 보안 위협 없는 샌드박스 실행을 지원하며, 대규모 빌드 로그 분석이나 긴 문서 기반의 개발 작업 시 성능 저하를 방지합니다. 이 프로젝트를 포크하여 특정 언어의 런타임 오류 전문 필터링 도구로 개조하거나, 로컬 RAG와 결합한 코드 히스토리 요약 엔진으로 파생시킬 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/shiyu-coder/Kronos" target="_blank">shiyu-coder/Kronos</a> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Python · ⭐ 49,575 · 🍴 8,286 · 오늘 +76 · 💡 산업 특화 AI 응용 기술</div>
+                <div class="orig">원문: Kronos: A Foundation Model for the Language of Financial Markets</div>
+                <div><span class="label">🎯 요약:</span> 금융 시계열 데이터를 언어로 처리해 시장 분석 및 수익률 예측을 수행하는 Python 기반 금융 특화 Foundation Model 프로젝트임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 수치 시계열을 토큰화해 학습하는 구조로 주식, 외환 등 자산군 구분 없는 제로샷 예측 성능과 OSS 기반 높은 커스텀 자유도를 제공함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>금융 데이터의 파편화와 자산별 특수성으로 인한 범용 모델 구축의 어려움을 시계열의 토큰화 및 언어 모델링 기법으로 해결했습니다. 수만 개의 시장 시나리오를 사전 학습하여, 별도 튜닝 없이도 추세 예측과 이상 탐지를 수행하는 제로샷(Zero-shot) 능력이 강점입니다. 실무에서는 퀀트 전략 수립이나 리스크 관리 시스템에 즉시 투입 가능하며, 포크 시 뉴스 API나 소셜 데이터와 결합해 멀티모달 예측 모델로 확장하는 아이디어가 유망합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Shell · ⭐ 348,728 · 🍴 29,618 · 오늘 +953 · 🤖 AI 에이전트 및 프레임워크</div>
+                <div class="orig">원문: Skills for Real Engineers. Straight from my .agents directory.</div>
+                <div><span class="label">🎯 요약:</span> LLM 에이전트의 로컬 코드 파일 검색, 수정, 분석 능력을 극대화하는 셸 스크립트 기반의 범용 CLI 스킬셋 라이브러리</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 복잡한 프롬프트 대신 검증된 셸 명령어로 에이전트의 로컬 작업 범위를 확장해 코드 검색 및 수정 업무의 신뢰도와 정확도를 향상시킴</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 AI 에이전트가 로우레벨 시스템 명령을 직접 조합하는 대신, 최적화된 셸 스크립트를 &#x27;도구(Tools)&#x27;로 호출하여 대규모 코드베이스를 안전하게 조작하게 합니다. 로컬 환경의 `.agents` 디렉토리에 배치하여 에이전트의 실행 가능 능력을 즉시 확장하며, 특히 코드 검색, 파일 분석, 대량 리팩터링 등 실무 엔지니어링 작업에 특화되어 있습니다. 실무에서는 AI 기반의 자동화된 기술 부채 해결이나 코드 정적 분석 결과 수정 작업에 즉시 투입 가능합니다. 포크 시 특정 언어의 AST 분석기나 클라우드 CLI 연동 스킬을 추가하여 특정 도메인 전용 AI 개발 에이전트로 맞춤형 확장이 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/danieldaeschle/rusty-teams" target="_blank">danieldaeschle/rusty-teams</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Rust · ⭐ 2,090 · 🍴 231 · 오늘 +621 · 🛠️ 고성능 클라이언트 및 도구</div>
+                <div class="orig">원문: A fast, native Microsoft Teams chat client.</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 고성능 네이티브 MS Teams 채팅 클라이언트 OSS. Electron 미사용으로 메모리 점유율을 낮추고 실행 속도 극대화함.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 무거운 Electron 기반 Teams의 리소스 소모 문제 해결. Rust 기반 고성능 런타임으로 저사양 환경 지원 및 Native 수준 UX 제공. 공식 앱의 무거운 환경을 탈피하려는 개발자 니즈 충족.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>공식 Teams 앱의 고질적인 문제인 과도한 RAM 점유와 느린 반응 속도를 Rust 네이티브 구현으로 해결하며 가벼운 워크플로우를 보장합니다. 저사양 하드웨어에서도 쾌적한 채팅이 가능해 IDE나 빌드 도구에 리소스를 집중해야 하는 개발 환경에 최적화되어 있습니다. 추후 API 연동을 통한 대화 요약 AI 기능을 추가하거나, 업무 자동화를 위한 CLI 기반 알림 봇 등으로 확장해 파생 프로젝트를 구성하기에 용이합니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
