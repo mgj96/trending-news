@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-18)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> LLM 기반 자율 에이전트의 실무 고도화와 고성능 시스템 소프트웨어 및 보안 자동화가 핵심입니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/openai/plugins" target="_blank">openai/plugins</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">JavaScript · ⭐ 11,120 · 🍴 1,332 · 오늘 +1,238 · 🤖 AI 에이전트 및 프롬프트</div>
+                <div class="orig">원문: OpenAI Plugins</div>
+                <div><span class="label">🎯 요약:</span> ChatGPT 외부 API 연동용 SDK 예제로 LLM 실시간 정보 조회와 액션 기능을 지원하는 플러그인 가이드</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM을 단순 챗봇에서 앱 제어 에이전트로 진화시키며 OpenAPI 표준 인터페이스로 서비스 연동 및 생태계 확장을 지원함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>ChatGPT가 학습 데이터의 시점 한계를 극복하고 실시간 웹 검색, 항공권 예약, SQL 쿼리 실행 등 외부 액션을 직접 수행하게 돕는 &#x27;도구 사용(Tool Use)&#x27; 프레임워크입니다. 개발자가 manifest.json과 OpenAPI 스펙을 정의하면 LLM이 이를 해석해 적절한 API 호출을 결정하며, 복잡한 비즈니스 로직을 대화형 인터페이스에 즉시 결합할 수 있습니다. 실무에서는 사내 지식 베이스 검색이나 자동화 워크플로우 대행에 활용되며, 포크 시 로컬 LLM을 위한 플러그인 어댑터나 기존 REST API를 플러그인 규격으로 변환하는 자동화 파이프라인 구축이 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills</a> <span class="chg up">▲3</span> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Shell · ⭐ 350,730 · 🍴 29,737 · 오늘 +1,341 · 🤖 AI 에이전트 및 프롬프트</div>
+                <div class="orig">원문: Skills for Real Engineers. Straight from my .agents directory.</div>
+                <div><span class="label">🎯 요약:</span> LLM 에이전트가 엔지니어링 업무를 자율 수행하도록 돕는 쉘 기반 도구 모음으로 코드 구조 탐색 및 테스트 누락 감지 등 실무 핵심 기능 제공</div>
+                <div><span class="label">🔥 흥미 포인트:</span> AI 에이전트의 단순 코딩을 넘어 실제 환경의 문제 해결을 지원하고 맷 포콕의 에이전트 워크플로우를 그대로 이식해 업무 생산성을 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>LLM 기반 에이전트가 개발 환경 내에서 파일 탐색, 타입 정의 추출, 누락된 테스트 감지 등의 구체적인 명령을 수행하게 돕는 CLI 도구 세트입니다. 에이전트의 단순 코드 생성을 넘어 실무 엔지니어의 작업 컨텍스트를 이해하고 검증하는 기능을 제공합니다. MCP(Model Context Protocol) 환경이나 자율 에이전트 워크플로우에 결합하여 수동 작업을 자동화하는 데 즉시 활용 가능합니다. 포크 시 특정 프레임워크 전용 진단 스크립트나 인프라 관리 기능을 추가하여 도메인 특화 에이전트용 스킬로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">shanraisshan/claude-code-best-practice</a> <span class="chg up">▲1</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">HTML · ⭐ 72,371 · 🍴 7,094 · 오늘 +1,270 · 🤖 AI 에이전트 및 프롬프트</div>
+                <div class="orig">원문: from vibe coding to agentic engineering - practice makes claude perfect</div>
+                <div><span class="label">🎯 요약:</span> [Claude를 단순 보조에서 전문 에이전트급으로 진화시키는 가이드로 MCP·CLI 최적화용 실무 프롬프트 전략 모음집]</div>
+                <div><span class="label">🔥 흥미 포인트:</span> [단순 응답 대신 Claude Code와 MCP 기반 자율 코드 수정 및 복잡한 설계 분석 방법론 제시로 개발자 관심 집중]</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 대규모 코드베이스 환경에서 Claude를 에이전트급 엔지니어로 활용하기 위한 구체적인 MCP(Model Context Protocol) 설정과 CLI 최적화 기법을 다룹니다. 개발자가 직관에 의존하는 &#x27;Vibe Coding&#x27;에서 벗어나, 체계적인 컨텍스트 제어와 프롬프트 엔지니어링을 통해 수천 줄의 코드 리팩토링 및 버그 수정을 자동화하는 실무 프로세스를 제안합니다. 실제 업무에서는 사내 라이브러리나 API 문서를 학습시킨 커스텀 MCP 서버와 결합하여 팀 표준 컨벤션을 준수하는 자율 개발 에이전트를 구축하는 데 즉시 활용할 수 있습니다. 포크 시 특정 프레임워크나 IaC(코드 기반 인프라) 최적화에 특화된 전용 에이전트 워크플로우를 생성하여 사내 CI/CD 파이프라인에 통합하는 아이디어로 확장이 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/google-gemini/gemini-skills" target="_blank">google-gemini/gemini-skills</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 5,884 · 🍴 637 · 오늘 +242 · 🤖 AI 에이전트 및 프롬프트</div>
+                <div class="orig">원문: Skills for the Gemini API, SDK and model/agent interactions</div>
+                <div><span class="label">🎯 요약:</span> Gemini API/SDK 환경에서 에이전트 성능 극대화를 위한 도구 호출 기반 스킬 라이브러리 및 Python 구현체</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 에이전트의 복잡한 Function Calling 로직 설계 없이 구글 공식 스킬 셋을 즉시 통합하여 실무 개발 생산성을 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 Gemini LLM이 도구 사용(Tool Use) 시 겪는 복잡한 Function Calling 스키마 정의와 에러 핸들링 과정을 표준화된 인터페이스로 래핑하여 제공합니다. 개발자는 별도의 프롬프트 엔지니어링 없이도 구글이 최적화한 Python 기반 스킬을 호출하여 검색, 데이터 처리 등 에이전트의 행동 반경을 즉시 확장할 수 있습니다. 실무에서는 외부 ERP 연동이나 사내 API 자동화 에이전트 구축 시 기반 모듈로 활용하기 적합하며, 이를 통해 도구 호출 정확도를 높이고 개발 시간을 단축합니다. 해당 저장소를 포크하여 특정 산업군(금융, 의료 등)에 특화된 전용 스킬셋을 구축하거나, 멀티모달 입력을 처리하는 복합 워크플로우 엔진으로 확장하는 아이디어를 추천합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/danieldaeschle/rusty-teams" target="_blank">danieldaeschle/rusty-teams</a> <span class="chg down">▼3</span> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Rust · ⭐ 3,020 · 🍴 322 · 오늘 +669 · ⚙️ 고성능 개발 도구</div>
+                <div class="orig">원문: A fast, native Microsoft Teams chat client.</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 MS Teams 네이티브 앱. Electron 공식 클라이언트의 리소스 점유와 속도 개선용 솔루션.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Electron의 RAM 과점 및 지연 해결. Rust의 메모리 효율성과 네이티브 UI를 결합해 압도적인 반응 속도와 시스템 최적화 환경을 실현함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Microsoft Teams의 Electron 기반 공식 클라이언트가 유발하는 과도한 RAM 점유와 반응 지연 문제를 해결하기 위해 Rust 언어로 개발된 네이티브 프로젝트입니다. MS Teams API와 웹 서비스를 활용하되 UI 렌더링을 네이티브 코드로 처리하여, 공식 앱 대비 메모리 사용량을 대폭 낮추고 고속의 인터페이스 반응성을 확보했습니다. 다수의 업무용 툴을 동시에 실행하여 시스템 자원이 부족한 환경이나 저사양 PC를 사용하는 개발자들에게 쾌적한 고성능 협업 환경을 제공합니다. 오픈소스로 제공되므로 이를 활용해 특정 조직 전용의 커스텀 대시보드를 통합하거나, 터미널 환경에 최적화된 TUI 클라이언트로 파생 개발할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/gofiber/fiber" target="_blank">gofiber/fiber</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Go · ⭐ 40,935 · 🍴 2,249 · 오늘 +388 · ⚙️ 고성능 개발 도구</div>
+                <div class="orig">원문: ⚡️ Express inspired web framework written in Go</div>
+                <div><span class="label">🎯 요약:</span> Fasthttp 기반 고성능 Go 웹 프레임워크로 Express 스타일 문법을 채택해 낮은 러닝커브와 제로 메모리 할당 수준의 처리 속도 제공.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Fasthttp의 압도적 성능과 Express의 직관적 API를 결합해 Go 입문 장벽을 낮추고 고부하 트래픽 처리가 필요한 MSA 환경 최적화로 인기임.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Fiber는 Go의 표준 라이브러리인 net/http 대신 Fasthttp 엔진을 사용하여 제로 메모리 할당을 지향하며, Techempower 벤치마크에서 최상위권의 처리량을 기록합니다. Node.js Express와 흡사한 라우팅 및 미들웨어 인터페이스를 갖춰 JavaScript 개발자가 Go 백엔드로 전환할 때 가장 유리한 생산성을 보장합니다. 실무에서는 대규모 트래픽 처리가 필요한 API 게이트웨이나 실시간 데이터 스트리밍 서비스 구축에 주로 활용됩니다. 이 프로젝트를 포크한다면 특정 산업군에 최적화된 경량 CMS 엔진을 만들거나, gRPC와 Fiber를 결합한 하이브리드 고성능 통신 프레임워크로 확장해 볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/commaai/openpilot" target="_blank">commaai/openpilot</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 65,227 · 🍴 11,571 · 오늘 +264 · 🛡️ 보안 및 시스템 자동화</div>
+                <div class="orig">원문: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</div>
+                <div><span class="label">🎯 요약:</span> 300종 이상의 차량 지원, Python 기반 자율 주행 및 로보틱스 OS, 기존 ADAS를 레벨 2 수준으로 업그레이드</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 복잡한 실차 제어를 Python 기반 E2E 딥러닝으로 구현, 300종 이상 호환되는 범용 로보틱스 스택 및 오픈소스 ADAS의 독보적 입지</div>
+                <div class="detail"><span class="label">📖 상세</span><br>openpilot은 카메라 데이터 기반의 E2E(End-to-End) 딥러닝 모델을 활용하여 차선 유지 및 어댑티브 크루즈 컨트롤 기능을 테슬라 오토파일럿 수준으로 제공합니다. CAN 버스 메시지 가로채기 방식을 통해 현대, 토요타 등 300여 종의 양산차와 통신하며, Python 기반 프레임워크로 하드웨어 가속 및 센서 퓨전을 효율적으로 처리합니다. 실무에서는 자율 주행 시뮬레이션 데이터 수집이나 로봇 팔, 물류 로봇 등 고정밀 실시간 제어가 필요한 로보틱스 연구 분야에 즉시 활용 가능합니다. 프로젝트를 포크하여 특정 환경에 특화된 배달 로봇 주행 알고리즘을 최적화하거나, 비전 AI를 결합한 공장 내 무인 운반차(AGV) 전용 제어 시스템으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/aquasecurity/trivy" target="_blank">aquasecurity/trivy</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Go · ⭐ 40,776 · 🍴 1,078 · 오늘 +366 · 🛡️ 보안 및 시스템 자동화</div>
+                <div class="orig">원문: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</div>
+                <div><span class="label">🎯 요약:</span> 컨테이너, K8s, IaC 내 보안 취약점과 설정 오류 및 시크릿 노출 탐지부터 SBOM 생성까지 통합 지원하는 Go 기반 보안 스캔 CLI 솔루션</div>
+                <div><span class="label">🔥 흥미 포인트:</span> SBOM 생성 의무화 추세 속에서 CI/CD 파이프라인에 즉시 통합 가능한 에이전트리스 방식의 광범위한 보안 스캔 성능 지원</div>
+                <div class="detail"><span class="label">📖 상세</span><br>단일 바이너리 형태로 컨테이너 이미지, IaC, 클라우드 리소스를 훑어 500개 이상의 설정 오류 및 수만 개의 CVE 취약점을 즉각 탐지합니다. SPDX 및 CycloneDX 규격의 SBOM 생성을 지원하여 미 백악관 행정명령 등 강화된 소프트웨어 공급망 보안 규준에 효과적으로 대응할 수 있습니다. 실무에서는 CI/CD 파이프라인에 통합해 보안 기준 미달 시 빌드를 차단하거나, K8s 환경에서 실행 중인 워크로드를 실시간 스캔하는 데 쓰입니다. 이를 포크하여 기업 내부의 커스텀 보안 정책(Rego)을 기본 내장한 전용 스캐너를 구축하거나, 탐지된 보안 결함을 LLM으로 자동 수정한 뒤 PR까지 생성하는 자동화 도구로 발전시킬 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/Zaneris/passenger" target="_blank">Zaneris/passenger</a> <span class="chg down">▼2</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">C# · ⭐ 2,137 · 🍴 150 · 오늘 +388 · ⚙️ 고성능 개발 도구</div>
+                <div class="orig">원문: A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.</div>
+                <div><span class="label">🎯 요약:</span> Win/mac/Linux용 C# OSS IDE로 스텝백 디버깅, 핫 리로드, AI 연동 및 Godot, .NET Aspire 환경 통합 지원용</div>
+                <div><span class="label">🔥 흥미 포인트:</span> VS/Rider급 스텝백 디버깅·프로파일링을 멀티 OS에서 무료 OSS로 제공하며 AI 코딩 에이전트 연동으로 생산성 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 Visual Studio나 Rider의 고가 유료 기능을 대체할 수 있는 강력한 기능들을 오픈소스로 제공하며, 특히 코드 실행 흐름을 뒤로 되돌려 오류를 추적하는 스텝백 디버깅과 실시간 반영 기능인 핫 리로드가 핵심입니다. .NET Aspire와 컨테이너 지원을 통해 복잡한 마이크로서비스 환경을 로컬에서 쉽게 구축할 수 있고, Godot 엔진 기반의 C# 게임 개발자들에게도 최적화된 작업 환경을 제공합니다. 실무에서는 LLM 기반 코딩 에이전트 전용 도구를 활용해 자동화된 코드 수정 및 디버깅 파이프라인을 구축하는 데 활용할 수 있습니다. 프로젝트 포크 시 기업 내부의 복잡한 데이터베이스 스키마나 인프라 환경을 시각화하여 IDE 내에 직접 통합하는 커스텀 대시보드 도구로 확장하는 아이디어가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <span class="chg down">▼4</span> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Python · ⭐ 19,042 · 🍴 3,233 · 오늘 +1,432 · 🤖 AI 에이전트 및 프롬프트</div>
+                <div class="orig">원문: Autonomous Hacking Agent for Red Team</div>
+                <div><span class="label">🎯 요약:</span> LLM 기반 레드팀 전용 자율 해킹 에이전트로 정찰부터 침투 및 권한 탈취까지 전 과정을 Python으로 자동화한 오픈소스 솔루션임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 수동 펜테스팅의 한계를 극복하고자 LLM의 추론 능력을 보안에 결합하여 실제 공격 시나리오를 자율적으로 생성하고 수행하는 혁신적 접근방식임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 파편화된 기존 보안 도구들을 LLM과 결합하여 공격 대상 탐색부터 취약점 실행까지의 복잡한 침투 과정을 자율적으로 수행하는 에이전트를 구축합니다. 정찰 단계에서 획득한 데이터를 실시간 분석해 최적의 공격 경로를 스스로 판단하며, 단순 반복적인 모의 해킹 업무를 자동화하여 레드팀의 운영 효율을 대폭 개선합니다. 실무에서는 CI/CD 파이프라인과 연동해 신규 코드 배포 시마다 보안 취약점을 상시 점검하는 자동화 도구로 활용하기에 적합합니다. 프로젝트를 포크한다면 특정 인프라 환경에 최적화된 공격 시나리오를 학습시키거나, 방어팀(Blue Team)의 침입 탐지 시스템 성능을 검증하기 위한 고도화된 공격 트래픽 생성기로 확장할 수 있습니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
