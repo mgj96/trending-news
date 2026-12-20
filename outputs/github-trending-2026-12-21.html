@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-21)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> AI 에이전트의 실행 환경 표준화와 보안 및 고성능 로컬 추론 기술이 트렌드를 주도하고 있습니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/google/GNM" target="_blank">google/GNM</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 4,000 · 🍴 376 · 오늘 +1,241 · 🎨 미디어 생성 및 3D 모델링</div>
+                <div class="orig">원문: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</div>
+                <div><span class="label">🎯 요약:</span> Google 파라메트릭 인체 모델 오픈 생태계로 고정밀 3D 얼굴 및 표정 제어가 가능한 GNM Head 기반 데이터 엔진 및 스택 지원</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 복잡한 FLAME 모델 라이선스 제약 해결 및 리깅 가능한 고품질 3D 데이터셋 OSS 공개로 AR/VR 휴먼 생성 효율 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>GNM은 기존의 복잡한 3D 인체 렌더링 파이프라인을 간소화하고, 데이터 중심의 파라메트릭 모델을 통해 누구나 정교한 3D 헤드 모델을 생성하도록 돕습니다. Python 기반 퍼셉션 스택을 활용해 실시간으로 얼굴의 기하학적 구조와 표정 변화를 추적하며, 이를 리깅(Rigging)이 가능한 고정밀 메시 데이터로 변환합니다. 실무에서는 모바일 AR 필터, AAA급 게임의 아바타 커스터마이징, 또는 가상 상담원 시스템의 실시간 페이셜 엔진으로 즉시 도입이 가능합니다. 프로젝트 포크 시 특정 연령대의 미세 표정 학습 모델을 추가하거나, LLM과 연동해 텍스트 입력만으로 감정 표현을 자동 생성하는 기능을 구현해볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank">HiveForensics-AI/knolo-core</a> <span class="chg up">▲2</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">JavaScript · ⭐ 729 · 🍴 309 · 오늘 +326 · 🤖 AI 에이전트 및 개발 인프라</div>
+                <div class="orig">원문: The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</div>
+                <div><span class="label">🎯 요약:</span> AI 에이전트 지식 공유용 오픈 프레임워크로 데이터 패킹 및 MCP 로컬 마운트를 통해 검증 가능한 결정론적 지식 환경 구축</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 벡터 DB 없이 다이제스트 기반 Knowledge Image로 지식 이동성 확보 및 MCP 연동 로컬 우선 추론과 활용 데이터의 투명성 증명 지원</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Knolo-core는 무거운 벡터 DB 대신 &#x27;Knowledge Image&#x27;라는 개념을 도입해 AI 에이전트가 지식을 컨테이너처럼 휴대하고 다이제스트 단위로 검증할 수 있게 합니다. MCP(Model Context Protocol)를 통해 로컬에 지식을 직접 마운트하여 할루시네이션을 억제하고, 특정 답변 생성에 정확히 어떤 데이터가 쓰였는지 소명 가능한 결정론적 구조를 제공합니다. 보안이 필수적인 기업 내 프라이빗 지식 베이스 구축이나 인터넷 연결이 제한된 환경의 에지(Edge) AI 에이전트 설계에 즉시 도입 가능합니다. 프로젝트를 포크한다면 의료나 법률 등 전문 분야별 지식 레지스트리 서비스를 구축하거나, 지식 이미지의 버전을 관리하고 배포하는 전용 CI/CD 파이프라인 도구로 확장해볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/Leonxlnx/cinetic" target="_blank">Leonxlnx/cinetic</a> <span class="chg down">▼1</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">TypeScript · ⭐ 6,638 · 🍴 442 · 오늘 +1,368 · 🎨 미디어 생성 및 3D 모델링</div>
+                <div class="orig">원문: Cinematic launch films and motion design from code, directed by your coding agent.</div>
+                <div><span class="label">🎯 요약:</span> TS 기반 모션 디자인 도구로 AI 에이전트가 영상 연출을 자동화해 고품질 런칭 필름 제작을 지원하는 생산성 강화용 OSS</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 전문 툴 없이 TS 코드로 모션 그래픽을 제어하며 LLM 기반 에이전트가 기획부터 연출까지 자동화해 런칭 영상 제작 리소스를 낮췄음</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 전문 영상 편집기 대신 TypeScript 코드를 사용해 시네마틱한 모션 디자인을 구현하며, AI 코딩 에이전트가 영상의 직접적인 연출가 역할을 수행하도록 설계되었습니다. 개발자가 요구사항만 전달하면 LLM 기반 에이전트가 카메라 워킹부터 텍스트 애니메이션까지 코드로 자동 생성하여 즉각적인 렌더링 결과물을 제공합니다. 실무에서는 SaaS 런칭 페이지의 히어로 섹션이나 기능 업데이트 홍보를 위한 고품질 숏폼 콘텐츠 제작에 즉시 투입해 비용을 절감할 수 있습니다. 이를 포크하여 Git 커밋 로그를 시각화하는 &#x27;배포 자동 브리핑 도구&#x27;나 실시간 데이터 대시보드를 시네마틱 영상으로 변환하는 엔진으로 확장하는 아이디어가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/ag-ui-protocol/ag-ui" target="_blank">ag-ui-protocol/ag-ui</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">TypeScript · ⭐ 23,270 · 🍴 2,061 · 오늘 +91 · 🤖 AI 에이전트 및 개발 인프라</div>
+                <div class="orig">원문: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</div>
+                <div><span class="label">🎯 요약:</span> LLM 에이전트의 UI 제어와 동적 컴포넌트 렌더링을 표준화해 프론트엔드 통합을 돕는 TS 기반 프로토콜</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 챗봇의 한계를 넘어 LLM 에이전트가 직접 UI를 제어 및 생성하는 표준 제시로 SaaS 자동화 및 차세대 AI 앱 수요 충족</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 LLM 에이전트가 단순 텍스트 응답을 넘어 웹 UI의 상태를 직접 인식하고 조작할 수 있도록 설계된 표준 프로토콜을 제공합니다. 에이전트는 JSON 기반 메시지로 버튼 클릭이나 폼 입력 같은 명령을 프론트엔드에 전달하며, 사용자는 에이전트가 실시간으로 생성한 커스텀 UI를 통해 복잡한 작업을 시각적으로 제어할 수 있습니다. 기업용 SaaS의 복잡한 설정을 자동화하거나 데이터 분석 대시보드를 대화형으로 조작하는 AI 비서 개발에 즉시 활용 가능합니다. 포크 시에는 특정 UI 라이브러리에 최적화된 컴포넌트 세트를 구축하거나, 에이전트의 UI 조작 이력을 추적하여 디버깅하는 툴킷으로 확장하는 아이디어가 유망합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/1jehuang/jcode" target="_blank">1jehuang/jcode</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Rust · ⭐ 22,993 · 🍴 2,723 · 오늘 +180 · 🤖 AI 에이전트 및 개발 인프라</div>
+                <div class="orig">원문: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 고성능 멀티 에이전트 워크플로우 제어용 코딩 에이전트 실행 하네스 및 대규모 API 기반 개발 자동화 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Python 기반 프레임워크 한계를 Rust로 해결하고 복잡한 멀티 에이전트 LLM 동시성 제어 및 대규모 코드베이스 분석 효율을 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Python 기반 에이전트 프레임워크에서 발생하는 오버헤드를 Rust의 고성능 동시성 모델로 해결하여 수십 명의 에이전트가 협업하는 대규모 프로젝트에 최적화되었습니다. 하네스 구조를 통해 LLM 기반 에이전트의 코드 수정, 테스트 실행, 디버깅 과정을 단일 파이프라인에서 고속으로 처리하며 대규모 소스코드 분석 시 지연 시간을 최소화합니다. 실무에서는 마이크로서비스 간의 복잡한 의존성을 분석하거나 전사적인 코드 마이그레이션 자동화 도구로 활용 가능하며, 포크 시 특정 언어의 정적 분석기나 기업 내 보안 가이드라인 준수 여부를 검사하는 전용 에이전트 계층을 추가해 커스텀 워크플로우를 구축할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/antirez/ds4" target="_blank">antirez/ds4</a> <span class="chg up">▲3</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">C · ⭐ 25,014 · 🍴 2,458 · 오늘 +202 · ⚡ 로컬 추론 및 고성능 도구</div>
+                <div class="orig">원문: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</div>
+                <div><span class="label">🎯 요약:</span> antirez의 DeepSeek 전용 C 기반 로컬 추론 엔진임. Metal/CUDA/ROCm 가속 및 Flash/PRO 모델 구동 지원함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Redis 제작자의 C 기반 DeepSeek 전용 엔진임. Metal/CUDA/ROCm 가속 및 저지연 추론을 통한 범용 GPU 최적화 지원함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Redis 창시자 antirez가 DeepSeek-V3 및 R1 모델의 효율적인 로컬 실행을 위해 외부 라이브러리 없이 C 언어로 직접 구현한 고성능 추론 엔진입니다. Metal, CUDA, ROCm 커널을 모두 지원하여 Mac과 NVIDIA/AMD GPU 환경에서 4-bit 양자화 모델을 극도의 저지연으로 구동할 수 있습니다. 복잡한 Python 의존성이 없어 임베디드 장치나 엣지 컴퓨팅 기반의 독립형 AI 어플라이언스 구축에 매우 적합합니다. 코드 가독성이 매우 뛰어나 특정 도메인용 최적화 연산자를 추가하거나 경량화된 분산 추론 시스템으로 포크하여 확장하기 좋습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">sickn33/agentic-awesome-skills</a> <span class="chg down">▼4</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 52,676 · 🍴 7,642 · 오늘 +613 · 🤖 AI 에이전트 및 개발 인프라</div>
+                <div class="orig">원문: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</div>
+                <div><span class="label">🎯 요약:</span> 3.8K+ 에이전트 스킬, 로컬 탐색, 실행 계획 미리보기를 지원하는 Claude/Cursor용 MCP기반 툴</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 3.8K+ 스킬 통합, MCP 확장, 실행 전 계획 검증 및 안정성 확보, Claude/Cursor 에이전트 생산성 극대화</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 에이전트가 수행할 수 있는 기능을 표준화된 3,823개 이상의 스킬셋으로 제공하여, Claude Code나 Cursor와 같은 도구의 작업 범위를 비약적으로 확장합니다. AAS Core를 통해 로컬 환경의 스킬 카탈로그를 탐색하고, 에이전트가 작업을 수행하기 전 &#x27;Plan Preview&#x27;를 통해 구체적인 실행 계획을 미리 검증함으로써 예기치 않은 오류나 비용 낭비를 방지합니다. 실무에서는 복잡한 인프라 관리나 반복적인 코드 리팩토링 작업을 자동화하는 전용 MCP 서버로 즉시 활용 가능하며, 포크 시 보안이나 데브옵스 등 특정 도메인에 최적화된 커스텀 스킬셋 패키지를 구축할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/google-research/harness2" target="_blank">google-research/harness2</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 30,795 · 🍴 3,070 · 오늘 +357 · ⚡ 로컬 추론 및 고성능 도구</div>
+                <div class="orig">원문: 상세 설명이 제공되지 않은 프로젝트입니다.</div>
+                <div><span class="label">🎯 요약:</span> (원본) 상세 설명이 제공되지 않은 프로젝트입니다.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/SnailSploit/Claude-Red" target="_blank">SnailSploit/Claude-Red</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 12,873 · 🍴 1,838 · 오늘 +191 · 🤖 AI 에이전트 및 개발 인프라</div>
+                <div class="orig">원문: claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</div>
+                <div><span class="label">🎯 요약:</span> Claude 스킬 시스템 기반 SQLi, EDR 우회 등 전문 보안 방법론을 주입하는 파이썬 SKILL.md 라이브러리</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 단순 프롬프트 대신 SKILL.md 구조로 LLM에 전문가급 공격 방법론을 내재화하여 모의 해킹 및 취약점 점검 자동화 구현함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 모호한 프롬프트 대신 SQL 인젝션, 쉘코드 작성, EDR 우회와 같은 고도화된 보안 공격 시나리오를 SKILL.md 형태의 정형 데이터로 관리하여 LLM의 출력 정확도를 높입니다. 파이썬 기반 도구로 Claude에 전문 방법론을 주입하며, 실제 모의 해킹 현장에서 취약점 분석 및 익스플로잇 코드 생성을 자동화하는 실무 보조 도구로 활용 가능합니다. 포크 시 기업 내부의 클라우드 인프라 진단이나 API 보안 가이드라인에 특화된 커스텀 라이브러리로 확장하여 보안 운영(SecOps) 효율을 극대화할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/fastrepl/anarlog" target="_blank">fastrepl/anarlog</a> <span class="chg down">▼3</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Rust · ⭐ 11,629 · 🍴 929 · 오늘 +532 · ⚡ 로컬 추론 및 고성능 도구</div>
+                <div class="orig">원문: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</div>
+                <div><span class="label">🎯 요약:</span> 로컬 SQLite/Rust 기반 OSS AI 미팅 노트. 봇 없이 개인 API 키로 데이터 유출 차단하는 앱</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Local-first 기반 데이터 보안과 GPUI의 빠른 성능. Granola 대체용 OSS 및 BYOK 기반 경제성 확보</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존 클라우드 기반 AI 미팅 도구의 데이터 유출 우려와 외부 봇 참여 문제를 로컬 우선(Local-first) 아키텍처와 BYOK(Bring Your Own Key) 방식으로 해결합니다. Zed 에디터에서 검증된 GPUI 프레임워크를 사용해 네이티브 수준의 빠른 반응성을 제공하며, 모든 회의 데이터는 로컬 SQLite에 저장되어 프라이버시를 보장합니다. 보안이 필수적인 기업 기밀 회의나 개인 업무 기록용으로 최적화되어 있으며, 포크 시 특정 도메인에 특화된 로컬 RAG 시스템을 구축하거나 사내 보안 규정에 맞춘 커스텀 암호화 레이어를 추가하는 파생 프로젝트로 확장이 가능합니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
