@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-23)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> AI 에이전트의 실무 제어 기술과 보안 취약점 점검을 위한 자동화 도구가 트렌드를 주도하고 있습니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/NVIDIA/NOCA" target="_blank">NVIDIA/NOCA</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 8,464 · 🍴 764 · 오늘 +2,494 · 🤖 AI 에이전트 및 자동화</div>
+                <div class="orig">원문: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</div>
+                <div><span class="label">🎯 요약:</span> 격리된 타겟 머신의 데스크톱, 브라우저, 터미널 워크플로우를 CLI로 제어 및 자동화하는 NVIDIA AI 에이전트</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 앤스로픽 Computer Use급 UI 제어 기능을 격리 환경 및 CLI 기반으로 구현해 보안 요건과 실무 생산성을 동시 충족함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>NOCA는 멀티모달 LLM이 화면을 인지하고 격리된 타겟 머신에서 마우스 클릭, 키보드 입력 등을 CLI로 실행하도록 돕는 오픈소스 에이전트입니다. Docker 컨테이너나 원격 호스트 등 독립된 환경 내에서 브라우징과 터미널 작업을 수행하므로, 보안이 중요한 엔터프라이즈 환경의 업무 자동화에 최적화되어 있습니다. 복잡한 레거시 소프트웨어의 GUI 테스트 자동화나 반복적인 클라우드 인프라 설정 워크플로우에 즉시 투입이 가능합니다. 프로젝트를 포크하여 사내 보안망 전용 로컬 VLM을 결합하거나, 특정 산업군 UI 패턴에 특화된 맞춤형 업무 자동화 봇으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/google/GNM" target="_blank">google/GNM</a> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Python · ⭐ 8,135 · 🍴 728 · 오늘 +2,300 · 🏗️ AI 인프라 및 모델링</div>
+                <div class="orig">원문: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</div>
+                <div><span class="label">🎯 요약:</span> Google 공개 GNM Head 기반 파라메트릭 인체 모델링 및 고성능 퍼셉션 스택 구축용 오픈소스 Python 프레임워크</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 정교한 3D 헤드 모델링의 높은 진입장벽 해결 및 Google급 데이터 기반의 파라메트릭 구조와 인식 알고리즘을 결합한 통합 표준 생태계</div>
+                <div class="detail"><span class="label">📖 상세</span><br>GNM(Generalizable Neural Models)은 인체의 기하학적 구조와 질감을 제어 가능한 파라미터로 수치화한 모델로, 첫 단계인 GNM Head를 통해 실시간 3D 얼굴 복원과 트래킹을 지원합니다. 기존 모델 대비 일반화 성능이 뛰어나 다양한 조명과 각도에서도 안정적인 인식을 제공하며, 개발자는 제공된 퍼셉션 스택을 활용해 정교한 AR 필터나 가상 아바타 시스템을 즉시 구축할 수 있습니다. 실무에서는 게임 엔진용 실시간 표정 동기화나 고정밀 안면 분석 도구로 활용 가능하며, 프로젝트 포크 시 특정 연령대에 특화된 미세 조정(Fine-tuning) 모델을 만들거나 모바일 기기용 경량화 추론 엔진으로 확장하는 아이디어를 제안합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/deepseek-ai/3FS" target="_blank">deepseek-ai/3FS</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">C++ · ⭐ 12,086 · 🍴 1,291 · 오늘 +568 · 🏗️ AI 인프라 및 모델링</div>
+                <div class="orig">원문: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</div>
+                <div><span class="label">🎯 요약:</span> NVMe·RDMA 기반 AI 학습·추론용 분산 FS로 GPU 클러스터 병목을 해결하는 C++ 최적화 스토리지</div>
+                <div><span class="label">🔥 흥미 포인트:</span> DeepSeek LLM 노하우로 커널 오버헤드 제거 및 NVMe-oF 기반 수백 대 SSD를 단일 네임스페이스에 통합한 혁신성</div>
+                <div class="detail"><span class="label">📖 상세</span><br>3FS(Fire-Flyer File System)는 수천 대의 GPU가 동시에 데이터를 읽고 쓰는 LLM 학습 환경에서 체크포인트 저장과 데이터 로딩 병목을 해결하기 위해 개발되었습니다. 사용자 공간(User-space) 설계와 RDMA 전송을 통해 커널 오버헤드를 제거하며, 수백 대의 NVMe SSD를 단일 네임스페이스로 묶어 초당 수 테라바이트급 대역폭을 구현합니다. 실무에서는 대규모 AI 모델 학습을 위한 고속 스토리지 레이어로 즉시 투입 가능하며, 포크 시 특정 도메인에 특화된 벡터 데이터베이스나 고성능 시계열 데이터 저장소로 변형하는 아이디어가 유망합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">kalil0321/reverse-api-engineer</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 7,646 · 🍴 777 · 오늘 +457 · 🤖 AI 에이전트 및 자동화</div>
+                <div class="orig">원문: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</div>
+                <div><span class="label">🎯 요약:</span> 웹사이트 분석 후 타입 기반 API 클라이언트 자동 생성 및 Claude Code, Cursor 등 AI 에이전트 연동을 지원하는 Python 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 수동 역공학 없이 웹 UI를 API로 즉시 전환하며 LLM 에이전트의 외부 도구 호출(Tool Use) 및 데이터 파싱 자동화 기능에 집중함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>공식 API가 없는 웹서비스의 데이터를 추출하기 위해 수동으로 네트워크 패킷을 분석하거나 복잡한 크롤러를 작성해야 했던 번거로움을 LLM 기반 코드 생성으로 해결합니다. 특정 사이트의 동작 구조를 분석하여 타입 힌트가 포함된 클라이언트 코드를 생성하므로, Claude Code나 Cursor 같은 AI 에이전트가 즉시 활용할 수 있는 인터페이스를 제공하는 것이 특징입니다. 레거시 시스템의 현대화나 API 미지원 플랫폼 전용 자동화 봇 개발에 유용하며, 특히 에이전트의 실시간 웹 조작 능력을 강화하는 데 최적화되어 있습니다. 이를 포크하여 특정 도메인 전용 API 스캐너로 고도화하거나, 생성된 API를 기반으로 즉시 REST 서버를 띄워주는 자동 래퍼(Wrapper) 기능을 추가하는 아이디어로 확장이 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/google/skills" target="_blank">google/skills</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 26,682 · 🍴 2,229 · 오늘 +109 · 🤖 AI 에이전트 및 자동화</div>
+                <div class="orig">원문: Agent Skills for Google products and technologies</div>
+                <div><span class="label">🎯 요약:</span> Gmail, Drive 등 구글 제품군을 LLM 에이전트가 직접 제어하도록 지원하는 Python 기반 공식 스킬 라이브러리</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 단순 질의응답을 넘어 Workspace API 호출 및 복합 작업 자동화 기능을 표준화된 인터페이스로 즉시 구현 가능한 높은 실무 활용성</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 LLM 에이전트가 Gmail, Calendar, Drive 등 구글 생태계의 데이터를 직접 다루고 실제 동작을 수행할 수 있는 표준화된 도구 모음을 제공합니다. 개발자는 복잡한 API 인증 및 호출 로직을 직접 설계할 필요 없이, 사전 정의된 Python 클래스를 통해 회의 예약이나 메일 초안 작성 같은 업무 자동화 기능을 에이전트에 즉시 통합할 수 있습니다. 특히 구글 클라우드 인프라와 결합하여 대규모 워크스페이스 데이터를 분석하고 시나리오별 워크플로우를 구축하는 데 최적화되어 있습니다. 포크 시에는 이 구조를 템플릿 삼아 Google Ads나 Analytics API를 연동하여 마케팅 특화 에이전트를 만들거나, 자사 내부 서비스용 커스텀 스킬 확장팩을 개발하는 아이디어로 파생 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank">HKUDS/Vibe-Trading</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 42,356 · 🍴 6,744 · 오늘 +829 · 🤖 AI 에이전트 및 자동화</div>
+                <div class="orig">원문: &quot;Vibe-Trading: Your Personal Trading Agent&quot;</div>
+                <div><span class="label">🎯 요약:</span> LLM 기반 뉴스·소셜 감성 분석과 차트 데이터를 결합해 개인용 맞춤 투자 전략 수립 및 API 연동 실시간 자동 매매 기능을 제공하는 에이전트</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 비정형 뉴스 및 소셜 감성 데이터를 LLM으로 정량화하고 차트 지표와 결합해 인간의 직관적 투자 방식을 정교한 자동화 알고리즘으로 구현함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>가격 지표 같은 정형 데이터뿐만 아니라 뉴스, 소셜 미디어 등에서 포착되는 시장의 분위기(Vibe)를 LLM으로 실시간 분석하여 매매 결정에 반영합니다. Python 기반으로 데이터 수집부터 감성 수치화, 전략 실행까지 전 과정을 자동화하며, 복잡한 금융 공학 지식 없이도 고도화된 개인용 퀀트 매매 시스템 구축을 돕습니다. 실무에서는 뉴스 헤드라인 기반의 변동성 예측 모델로 활용할 수 있으며, 포크(Fork) 시 특정 섹터 리포트 RAG를 추가하거나 가상자산 DEX API와 연결해 온체인 분석 기반 에이전트로 확장하기에 용이합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/NVIDIA/garak" target="_blank">NVIDIA/garak</a> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 12,482 · 🍴 1,874 · 오늘 +1,024 · 🛡️ AI 보안 및 코드 검증</div>
+                <div class="orig">원문: the LLM vulnerability scanner</div>
+                <div><span class="label">🎯 요약:</span> NVIDIA 제작 LLM 전용 보안 스캐너로 프롬프트 인젝션, 탈옥, 환각 등 잠재적 취약점을 정밀 탐지하여 리포팅하는 Python OSS</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 배포 전 레드팀 테스트 자동화 수요 대응 및 프롬프트 인젝션과 데이터 유출을 CLI 환경에서 다각도로 검증 가능한 높은 확장성</div>
+                <div class="detail"><span class="label">📖 상세</span><br>garak은 네트워크 보안의 nmap처럼 작동하여, HuggingFace나 OpenAI API로 연결된 모델에 수천 개의 공격 프롬프트를 투고해 보안 결함을 진단합니다. 탈옥(Jailbreak), 개인정보 유출, 유해 콘텐츠 생성 등 9가지 이상의 카테고리를 검사하며 HTML 기반의 가독성 높은 취약점 분석 리포트를 즉시 생성합니다. 실무에서는 CI/CD 파이프라인에 통합해 LLM 업데이트 시 보안 리그레션 테스트를 자동화하는 용도로 활용하기에 적합합니다. 프로젝트 포크 시 한국어 특유의 우회 표현이나 특정 산업군(금융, 의료)의 규제 준수 여부를 검증하는 도메인 특화형 스캐너로 확장해 볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/google-research/harness2" target="_blank">google-research/harness2</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 32,308 · 🍴 3,196 · 오늘 +516 · 🏗️ AI 인프라 및 모델링</div>
+                <div class="orig">원문: 상세 설명이 제공되지 않은 프로젝트입니다.</div>
+                <div><span class="label">🎯 요약:</span> (원본) 상세 설명이 제공되지 않은 프로젝트입니다.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 분석을 위한 API 키가 없거나 프로젝트 설명이 부족합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/alibaba/open-code-review" target="_blank">alibaba/open-code-review</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Go · ⭐ 59,948 · 🍴 4,651 · 오늘 +55 · 🛡️ AI 보안 및 코드 검증</div>
+                <div class="orig">원문: Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</div>
+                <div><span class="label">🎯 요약:</span> 알리바바 검증 정적 분석·LLM 결합 리뷰 툴로 라인별 피드백 및 NPE, SQLi 등 다국어 보안 점검을 지원함.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM과 정적 분석 결합으로 오탐 제거 및 OpenAI/Anthropic 호환과 보안을 갖춘 하이브리드 기반 실무용 리뷰 툴임.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존 정적 분석의 높은 오탐률과 LLM의 할루시네이션 문제를 해결하기 위해 정적 분석 파이프라인과 LLM 에이전트를 결합한 하이브리드 아키텍처를 채택했습니다. 알리바바의 대규모 인프라에서 검증된 NPE, SQL 인젝션, 스레드 안정성 등 다국어 보안 취약점 점검 규칙을 내장하여 정밀한 라인 단위 피드백을 실시간으로 제공합니다. OpenAI 및 Anthropic 등 주요 LLM API와 호환되어 기업의 보안 정책에 맞는 모델을 선택적으로 연동해 리뷰 품질을 최적화할 수 있습니다. 포크(Fork) 시 사내 고유의 코딩 컨벤션이나 비즈니스 로직에 특화된 정적 규칙을 추가하여 자동화된 기술 부채 관리 및 전사적 코드 표준화 도구로 활용 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/openhackai/OpenHack" target="_blank">openhackai/OpenHack</a> <span class="chg down">▼7</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">TypeScript · ⭐ 4,874 · 🍴 762 · 오늘 +1,088 · 🛡️ AI 보안 및 코드 검증</div>
+                <div class="orig">원문: The #1 Open Source Pentest Harness</div>
+                <div><span class="label">🎯 요약:</span> LLM 취약점용 오픈소스 펜테스트 하네스로 프롬프트 인젝션 및 데이터 유출 등 레드팀 공격 자동화와 AI 보안성 평가 리포트를 생성함.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> AI 보안 사고 급증에 대응해 LLM 탈옥 및 독성 테스트를 자동화하고 표준화된 레드팀 환경을 즉시 구축해 AI 앱의 실전 방어력을 검증 가능한 강점임.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 LLM 기반 애플리케이션의 프롬프트 인젝션, 민감 정보 유출 등 보안 약점을 실전 공격 시나리오로 자동 검증하는 환경을 제공합니다. 개발자는 CLI와 대시보드를 통해 다양한 공격 벡터를 설정하고, 서비스 배포 전 AI 모델의 안전성 한계치를 수치화된 리포트로 확인할 수 있습니다. 실무에서는 대규모 언어 모델을 활용한 챗봇이나 API 서비스의 보안 감사(Audit) 과정에 도입하여 레드팀 활동의 효율을 극대화하기 좋습니다. 오픈소스로 공개된 만큼 이를 포크하여 특정 산업군에 특화된 규제 준수(Compliance) 체크 리스트나 자사 맞춤형 공격 라이브러리를 추가한 엔터프라이즈 보안 솔루션으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
