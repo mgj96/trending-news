@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-29)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> AI 에이전트의 실무 구현을 위한 데이터 수집, 인프라 구축 및 고성능 연산 최적화 도구들이 트렌드를 주도하고 있습니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">0x0funky/agent-sprite-forge</a> <span class="chg up">▲1</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Python · ⭐ 10,766 · 🍴 927 · 오늘 +1,492 · 🤖 AI 에이전트 및 인프라</div>
+                <div class="orig">원문: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</div>
+                <div><span class="label">🎯 요약:</span> 프롬프트로 2D 게임 캐릭터, 모션, 맵 에셋을 자동 생성하고 브라우저 실행용 게임까지 빌드하는 Python 기반 AI 에이전트 스킬셋</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM으로 복잡한 스프라이트 시트 및 애니메이션 구현 난이도 해결.단순 에셋 제작 외 즉시 플레이 가능한 게임 프로토타입 빌드</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 AI 에이전트를 활용해 기획 단계의 텍스트 요청을 픽셀 아트 기반 캐릭터, 애니메이션, 타일 맵 등 구체적인 게임 리소스로 변환하는 워크플로우를 제공합니다. 단순 이미지 생성을 넘어 스프라이트 시트 정렬과 프레임 구성을 자동화하여 수작업 시간을 획기적으로 단축합니다. 특히 생성된 에셋을 결합해 웹 브라우저에서 바로 조작 가능한 미니 게임 형태로 빌드해주는 기능이 포함되어 있어 빠른 프로토타이핑에 최적화되어 있습니다. 실무에서는 게임 잼(Game Jam) 참가나 인디 게임의 초기 에셋 가이드라인 구축에 유용하며, 포크(Fork) 시 특정 게임 엔진(Unity, Godot) 맞춤형 에셋 익스포터로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/Thysrael/Horizon" target="_blank">Thysrael/Horizon</a> <span class="chg down">▼1</span> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Python · ⭐ 22,655 · 🍴 2,962 · 오늘 +1,853 · 🔍 데이터 수집 및 처리</div>
+                <div class="orig">원문: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</div>
+                <div><span class="label">🎯 요약:</span> RSS·X 등 다채널 정보를 수집해 LLM으로 핵심을 추출하는 AI 뉴스 레이더. 관심도 기반 필터링으로 노이즈 없는 고품질 맞춤형 기술 피드 구축 지원.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 채점으로 노이즈를 제거해 핵심 기술만 선별. Python/Docker 기반의 쉬운 배포와 OpenAI API 연동을 통한 뉴스 요약 및 자동화 지원.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Horizon은 흩어진 RSS 피드와 SNS 소식을 통합 수집한 뒤, 사용자가 정의한 페르소나와 LLM을 결합해 정보의 가치를 자동 평가하고 요약합니다. 매일 쏟아지는 기술 문서와 블로그 포스트 중 본인의 관심 분야에만 집중할 수 있도록 돕는 개인용 대시보드 구축에 최적화되어 있습니다. 이를 포크하여 특정 기술 스택의 보안 취약점 업데이트만 추적하거나, 사내 기술 트렌드를 요약하여 메신저로 전송하는 자동화 봇으로 발전시킬 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/thisnick/agent-wechat" target="_blank">thisnick/agent-wechat</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Rust · ⭐ 3,545 · 🍴 1,584 · 오늘 +841 · 🤖 AI 에이전트 및 인프라</div>
+                <div class="orig">원문: Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 오픈소스 위챗 클라이언트 대체제로 데스크톱 및 CLI, API 기능을 통합 제공하며 AI 에이전트 연동을 지원함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 폐쇄적 위챗 생태계를 API·CLI로 개방해 AI 에이전트 자동화 구현 및 Rust 기반 고성능·보안성 확보로 멀티 플랫폼 환경 지원함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>공식 클라이언트의 제약에서 벗어나 WeChat을 프로그래밍 방식으로 제어할 수 있도록 Rust 기반의 가볍고 빠른 런타임을 제공합니다. WebSocket 및 HTTP API를 통해 메시지 송수신과 연락처 관리를 자동화하며, 기존의 복잡한 프로토콜 분석 없이도 즉시 개발 환경에 통합할 수 있는 것이 장점입니다. 이를 활용해 LLM 연동형 지능형 비서나 자동화된 고객 응대 봇을 구축할 수 있으며, 프로젝트 포크 시 특정 비즈니스 로직에 특화된 전용 CRM이나 보안 모니터링 툴로 확장하기에 용이합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 28,275 · 🍴 4,970 · 오늘 +1,546 · 🤖 AI 에이전트 및 인프라</div>
+                <div class="orig">원문: Autonomous Hacking Agent for Red Team</div>
+                <div><span class="label">🎯 요약:</span> LLM 기반 레드팀 자율 해킹 에이전트로 정찰, 취약점 스캔, 침투 테스트 전 과정을 자동 수행하는 Python 기반 보안 프레임워크.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 수동 모의 해킹 공수를 절감하고 LLM 추론과 보안 도구를 결합해 인간 개입 없이 실시간 침투 시나리오를 생성 및 실행하는 자동화 기술임.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존의 정적인 스캐너와 달리 LLM의 추론 기능을 활용해 타겟 시스템의 반응에 따라 실시간으로 공격 전략을 수정하며 침투를 시도합니다. Nmap이나 Metasploit 같은 주요 보안 도구를 CLI로 제어하고 실행 결과 로그를 분석해 다음 단계의 Task를 자율적으로 생성하는 루프 구조로 동작합니다. 실무에서는 기업 내부망의 지속적인 보안 점검이나 CI/CD 파이프라인 내 DevSecOps 단계의 자동 침투 테스트용으로 활용하기 적합합니다. 포크 시 특정 클라우드 환경(AWS/GCP) 전용 공격 시나리오를 학습시키거나, 이에 대응하는 자율 방어(Blue Team) 에이전트로 확장해 볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/NVIDIA/warp" target="_blank">NVIDIA/warp</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 8,696 · 🍴 868 · 오늘 +680 · ⚡ 고성능 연산 및 최적화</div>
+                <div class="orig">원문: A Python framework for GPU-accelerated simulation, robotics, and machine learning.</div>
+                <div><span class="label">🎯 요약:</span> Python을 JIT 기반 CUDA 커널로 변환해 로보틱스용 물리 시뮬레이션을 가속하는 고성능 미분 가능 GPU 연산 프레임워크</div>
+                <div><span class="label">🔥 흥미 포인트:</span> C++/CUDA 없이 Python만으로 고성능 물리 엔진을 구현하며 PyTorch 제로 카피 연동 및 미분 지원으로 강화학습 효율을 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Warp는 Python 코드를 실시간으로 최적화된 CUDA 커널로 변환하여 기존 CPU 기반 물리 엔진 대비 수십 배 이상의 연산 속도를 보장합니다. 미분 가능한(Differentiable) 시뮬레이션 기능을 통해 그래디언트 기반의 로봇 제어 최적화나 복잡한 물리 법칙이 포함된 ML 모델 학습에 즉시 활용할 수 있습니다. 특히 PyTorch, JAX와 같은 딥러닝 프레임워크와 메모리 복사 없이 데이터를 공유하므로 하이브리드 워크플로우 구성 시 병목 현상을 해결합니다. 이 프로젝트를 포크한다면 특정 도메인의 소프트 바디 시뮬레이터나 실시간 충돌 감지가 필요한 자율 주행 시뮬레이션 엔진으로 확장해볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/lusor-ai/lusor" target="_blank">lusor-ai/lusor</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">TypeScript · ⭐ 2,606 · 🍴 400 · 오늘 +920 · 🤖 AI 에이전트 및 인프라</div>
+                <div class="orig">원문: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</div>
+                <div><span class="label">🎯 요약:</span> 실물 iPhone/Android 기기를 클라우드에 대규모 구축하고 AI 에이전트를 모바일 환경에 배포하는 TypeScript 기반 인프라</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 에뮬레이터 한계를 넘어 실제 모바일 UI를 조작하는 AI 에이전트 개발 및 실물 기기 대규모 원격 제어와 클라우드 기반 테스트 자동화 기능</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 에이전트가 가상 환경이 아닌 실제 모바일 앱의 UI/UX를 직접 이해하고 조작할 수 있도록 대규모 실물 기기 팜(Device Farm) 구축 및 배포 과정을 자동화합니다. 기존 에뮬레이터에서 발생하던 성능 저하 및 보안 우회 호환성 문제를 해결하며, 실제 iPhone과 Android 기기를 API로 제어하여 복잡한 사용자 행동을 시뮬레이션할 수 있습니다. 실무에서는 모바일 게임 자동화, 앱 품질 보증(QA) 자동화, 혹은 개인화된 모바일 비서 서비스의 백엔드 인프라로 즉시 활용 가능합니다. 프로젝트를 포크하여 시각적 언어 모델(VLM)을 결합한 지능형 UI 탐색기나 특정 하드웨어에 최적화된 프라이빗 디바이스 클라우드 솔루션으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/google/or-tools" target="_blank">google/or-tools</a> <span class="chg down">▼2</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">C++ · ⭐ 16,544 · 🍴 2,798 · 오늘 +605 · ⚡ 고성능 연산 및 최적화</div>
+                <div class="orig">원문: Google&#x27;s Operations Research tools:</div>
+                <div><span class="label">🎯 요약:</span> 물류 경로, 인력 일정 등 최적화 문제를 C++, Python, Java API로 해결하는 구글의 고성능 오픈소스임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> VRP, MIP 문제를 푸는 CP-SAT 엔진 탑재로 물류 경로, 생산 일정 및 클라우드 리소스 배분 효율을 극대화하는 SW임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>OR-Tools는 수천 개의 변수와 제약 조건이 얽힌 복잡한 조합 최적화 문제를 해결하기 위한 구글의 소프트웨어 라이브러리입니다. 세계적 성능의 CP-SAT 솔버를 통해 택배 차량의 최단 배송 경로(VRP) 계산이나 제조 공장의 생산 스케줄링 등을 수 초 내에 최적화할 수 있습니다. 실무에서는 배달 플랫폼의 실시간 배차 엔진, 데이터 센터 서버 리소스 할당, 인력 교대 근무 편성 등에 활용됩니다. 해당 프로젝트를 포크한다면 특정 산업군에 특화된 실시간 경로 최적화 API를 구축하거나, ML을 결합해 최적화 속도를 높이는 하이브리드 솔버로 확장 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank">yushui2022/Moltskin-Browser</a> <span class="chg up">▲1</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 1,702 · 🍴 285 · 오늘 +532 · 🤖 AI 에이전트 및 인프라</div>
+                <div class="orig">원문: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</div>
+                <div><span class="label">🎯 요약:</span> Chromium 패치 기반 안티 디텍트 브라우저로 AI 에이전트용 프로필 격리, 프록시, MCP 지원 및 로컬 런타임 OSS</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 봇 탐지 우회 및 핑거프린팅 방지로 LLM 에이전트의 웹 자동화 안정성을 확보하며 MCP 연동을 통한 로컬 런타임 제어가 강점임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Moltskin-Browser는 웹사이트의 봇 탐지 알고리즘을 우회하기 위해 Chromium 엔진을 직접 수정하여 고유한 브라우저 지문을 생성하고 격리된 프로필 환경을 제공합니다. Claude나 GPT 같은 LLM 에이전트가 MCP를 통해 프록시와 결합된 다수의 브라우저 세션을 로컬에서 직접 제어할 수 있게 돕는 것이 핵심입니다. 실무에서는 계정 차단 리스크가 큰 이커머스 가격 모니터링이나 소셜 미디어 자동화 마케팅 도구 개발에 즉시 투입 가능합니다. 프로젝트 포크 시 특정 도메인에 최적화된 스텔스 자동화 엔진이나 다중 계정 중앙 관리용 대시보드로 확장하는 방향을 추천합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/Panniantong/Agent-Reach" target="_blank">Panniantong/Agent-Reach</a> <span class="chg down">▼6</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 128,643 · 🍴 11,603 · 오늘 +2,232 · 🔍 데이터 수집 및 처리</div>
+                <div class="orig">원문: Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</div>
+                <div><span class="label">🎯 요약:</span> 트위터, 레딧, 유튜브, 깃허브 등 주요 SNS 데이터를 API 비용 없이 CLI로 수집해 AI 에이전트에 실시간 연결하는 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 유료 API 없이 X, 레딧, 유튜브 등 파편화된 SNS 데이터를 통합 수집하며 에이전트의 외부 정보 탐색 및 실시간 RAG 활용성 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 각 SNS 플랫폼의 비싼 API 과금 체계와 복잡한 접근 권한 문제를 CLI 기반 스크래핑으로 우회하여 AI 에이전트에게 실시간 웹 탐색 능력을 부여합니다. 특정 API 키 없이도 트위터, 레딧, 유튜브, 샤오홍슈 등 글로벌 서비스의 데이터를 검색 및 파싱하여 LLM이 즉시 이해할 수 있는 형태의 텍스트 데이터로 제공합니다. 실무에서는 최신 트렌드 분석을 위한 실시간 데이터 수집기나 특정 주제에 대한 멀티 플랫폼 교차 검증 자동화 도구로 즉시 활용할 수 있습니다. 이를 포크하여 뉴스레터 자동 생성 봇이나 소셜 미디어 감성 분석을 결합한 투자 보조 에이전트로 확장 개발하기에 매우 적합한 오픈소스입니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/opendatalab/MinerU" target="_blank">opendatalab/MinerU</a> <span class="chg down">▼4</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 88,334 · 🍴 7,164 · 오늘 +1,071 · 🔍 데이터 수집 및 처리</div>
+                <div class="orig">원문: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</div>
+                <div><span class="label">🎯 요약:</span> 복잡한 PDF/오피스 문서를 LLM용 Markdown/JSON으로 변환해 에이전틱 워크플로우를 가속하는 데이터 파싱 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> PDF 수식·표를 LaTeX로 정밀 변환해 정제 비용을 줄이고 고성능 RAG 및 AI 에이전트 구축 효율을 획기적으로 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>레이아웃 파싱 알고리즘을 통해 수식은 LaTeX로, 표는 Markdown 형식으로 정확하게 추출하여 LLM이 즉시 처리 가능한 지식 베이스를 생성합니다. 기존 OCR과 달리 문서의 계층 구조와 의미 단위를 보존하므로, 검색 증강 생성(RAG) 시 발생하는 데이터 노이즈를 획기적으로 줄여 답변의 정확도를 높입니다. 실무에서는 대규모 논문 데이터셋 구축이나 법률·금융 보고서 자동 분석 에이전트의 데이터 전처리 파이프라인에 즉시 통합할 수 있습니다. 프로젝트를 포크하여 특정 산업군 전용 특수 기호나 커스텀 레이아웃에 최적화된 도메인 특화 데이터 추출 SaaS로 고도화하는 아이디어를 추천합니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
