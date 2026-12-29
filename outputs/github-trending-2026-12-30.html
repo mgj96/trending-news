@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2026-12-30)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> 실무 워크플로우에 즉시 투입 가능한 특화형 AI 에이전트와 이를 지원하는 개발 도구 및 인프라가 강세입니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">0x0funky/agent-sprite-forge</a> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Python · ⭐ 12,899 · 🍴 1,067 · 오늘 +2,028 · 🤖 실무 특화 AI 에이전트</div>
+                <div class="orig">원문: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</div>
+                <div><span class="label">🎯 요약:</span> 자연어 요청을 2D 캐릭터, 애니메이션, 맵으로 변환하며 브라우저 실행 가능 게임까지 즉시 빌드하는 LLM 에이전트 기반 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 게임 기획부터 리소스 생성 및 코드 구현까지 LLM이 자동 처리하며, 파편화된 게임 에셋 제작 파이프라인을 텍스트 인터페이스로 통합 해결함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Agent-Sprite-Forge는 기획 단계의 텍스트를 입력받아 캐릭터 스프라이트 시트, 애니메이션 무브셋, 타일맵 등 2D 게임에 필수적인 에셋을 LLM 에이전트가 직접 생성하고 조립합니다. 단순한 이미지 생성을 넘어 브라우저에서 즉시 실행 가능한 게임 로직까지 구현하여 프로토타이핑 속도를 비약적으로 높여줍니다. 실무에서는 게임 디자인 초안 검증이나 교육용 미니게임 제작에 활용할 수 있으며, Fork 시 Phaser.js 같은 전문 게임 엔진 API와 연결하여 상용 수준의 에셋 자동화 파이프라인으로 확장하기에 용이합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <span class="chg up">▲2</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 30,261 · 🍴 5,324 · 오늘 +2,514 · 🤖 실무 특화 AI 에이전트</div>
+                <div class="orig">원문: Autonomous Hacking Agent for Red Team</div>
+                <div><span class="label">🎯 요약:</span> LLM 기반 침투 테스트 자동화 에이전트로 정찰, 취약점 분석, 익스플로잇 등 레드팀 워크플로우 전 과정을 Python 환경에서 독립 수행함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 추론 기반 복합 공격 시나리오 생성 및 CLI 도구 연동으로 실시간 취약점 식별을 자동화해 보안 전문가의 수동 점검 리소스를 혁신적으로 절감함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존 침투 테스트의 수동 작업 한계를 극복하기 위해 LLM의 Chain-of-Thought 능력을 활용, 타겟 시스템 분석 후 최적의 공격 경로를 스스로 결정하고 실행합니다. Python 환경에서 Nmap이나 Metasploit 같은 주요 보안 도구 CLI를 직접 제어하며, 정찰부터 익스플로잇까지의 복잡한 과정을 자율적으로 처리합니다. 기업 보안팀은 이를 활용해 고비용의 외부 컨설팅 없이도 상시 자동화된 모의 해킹 환경을 구축하고 인프라의 보안 접점을 실시간 모니터링할 수 있습니다. 해당 프로젝트를 포크하여 특정 보안 규정 준수 여부를 확인하는 자동화 감사 도구나, 공격 패턴을 역분석해 방어 로직을 생성하는 Blue Team용 대응 AI로 확장하는 아이디어가 유효합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/Thysrael/Horizon" target="_blank">Thysrael/Horizon</a> <span class="chg down">▼1</span> <span class="meta">🔁 5일 연속</span></div>
+                <div class="meta">Python · ⭐ 23,702 · 🍴 3,065 · 오늘 +1,223 · 🤖 실무 특화 AI 에이전트</div>
+                <div class="orig">원문: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</div>
+                <div><span class="label">🎯 요약:</span> RSS, GitHub 소식을 LLM이 요약해 노이즈 없이 핵심만 골라주는 Python 기반 AI 뉴스 레이더 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM 에이전트가 RSS와 논문을 선별·가공하며 JSON 설정, Markdown 출력 지원으로 워크플로우 통합, 자동화 지원함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Horizon은 RSS, Arxiv, GitHub 등 수많은 소스로부터 쏟아지는 방대한 정보를 LLM을 활용해 사용자 맞춤형으로 필터링하고 요약하는 AI 에이전트입니다. 사용자가 정의한 관심 키워드와 우선순위에 따라 정보의 가치를 점수화하고, 매일 Markdown 형태의 깔끔한 리포트를 생성하여 정보 과잉 문제를 해결합니다. 실무에서는 최신 기술 스택 업데이트 모니터링이나 특정 도메인의 논문 요약 자동화에 유용하게 활용될 수 있습니다. 오픈소스를 포크하여 특정 기술 스택 전용 뉴스레터 봇을 만들거나, Slack·Discord 등 협업 툴과 연동해 팀 단위의 지식 공유 시스템으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/thisnick/agent-wechat" target="_blank">thisnick/agent-wechat</a> <span class="chg down">▼1</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Rust · ⭐ 5,082 · 🍴 2,110 · 오늘 +1,875 · 🤖 실무 특화 AI 에이전트</div>
+                <div class="orig">원문: Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 데스크탑·CLI·API 위챗 클라이언트 대체제. AI 에이전트 연동용 OpenClaw 지원 및 메신저 기반 자동화에 최적화된 도구임.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 위챗을 API로 개방해 LLM 에이전트를 채팅에 직접 결합함 Rust의 고성능·저지연성 기반 대량 메시지 처리 및 자동화 기능을 제공하는 높은 확장성임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 폐쇄적인 위챗 환경을 API 형태로 개방하여 사용자가 직접 만든 LLM 에이전트를 메신저 워크플로우에 통합하지 못하던 문제를 해결합니다. Rust를 사용하여 메모리 안전성과 실행 속도를 확보했으며, GUI 클라이언트를 넘어 CLI와 API 서버 기능을 제공해 터미널 환경이나 외부 서버와의 연동이 매우 용이합니다. 실무에서는 고객 문의에 자동 응답하는 AI 챗봇 구축이나 특정 키워드 모니터링을 통한 사내 알림 자동화 도구로 활용할 수 있습니다. 프로젝트를 포크한다면 위챗과 Slack/Discord를 연결하는 크로스 플랫폼 브릿지를 구축하거나, 로컬 LLM을 내장한 프라이빗 CRM 에이전트로 확장하는 시도가 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/shinyobjectz/raea" target="_blank">shinyobjectz/raea</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">TypeScript · ⭐ 7,684 · 🍴 591 · 오늘 +222 · 🛠️ AI 기반 개발 및 창작 도구</div>
+                <div class="orig">원문: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</div>
+                <div><span class="label">🎯 요약:</span> AI 명령으로 비디오, 3D, 게임 콘텐츠를 생성하는 React 및 TS 기반 Rust/Bevy 구동 로컬 GPU 렌더링 엔진</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 클라우드 비용 없는 로컬 GPU 환경에서 Rust/Bevy 엔진을 구동하며, React/TS로 AI 기반 3D 및 모션 콘텐츠를 직접 제어하는 고성능 제작 환경 제공</div>
+                <div class="detail"><span class="label">📖 상세</span><br>기존의 무거운 전문 그래픽 툴 대신 웹 개발자에게 익숙한 React와 TypeScript 환경에서 AI가 비디오, 게임, 모션 그래픽을 즉각 생성하도록 설계된 엔진입니다. Rust 기반 Bevy 엔진의 강력한 로컬 GPU 가속 성능을 활용해 클라우드 의존성 없이 복잡한 렌더링 작업을 수행하며, AI 프롬프트를 실시간 그래픽 코드로 변환하는 가교 역할을 합니다. 실무에서는 사용자 맞춤형 마케팅 영상 자동 제작이나 인터랙티브 3D 웹 요소 구축에 활용 가능하며, 특정 도메인 전용 LLM을 연동하여 아키텍처 설계나 게임 에셋 전용 생성기로 포크하여 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/infiniflow/ragflow" target="_blank">infiniflow/ragflow</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Go · ⭐ 96,631 · 🍴 11,849 · 오늘 +273 · 🏗️ 지능형 데이터 및 시스템 인프라</div>
+                <div class="orig">원문: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</div>
+                <div><span class="label">🎯 요약:</span> 복잡한 비정형 데이터 추출과 에이전트 워크플로우를 결합한 고정밀 RAG 엔진 기반의 컨텍스트 인프라 솔루션임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 고성능 DeepDoc 파싱으로 표/차트 추출 오차를 줄이고 멀티스텝 추론 에이전트를 네이티브로 통합해 LLM 답변의 할루시네이션을 최소화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 단순 검색을 넘어 &#x27;DeepDoc&#x27;이라는 자체 파싱 기술을 통해 표와 차트가 포함된 복잡한 PDF 문서에서 정확한 정보를 추출하는 문제를 해결합니다. 사용자는 다양한 LLM과 벡터 DB를 선택할 수 있으며, 다단계 추론이 가능한 에이전트 기반 워크플로우를 통해 정교한 답변 생성 프로세스를 GUI에서 직접 설계할 수 있습니다. 금융 보고서나 기술 매뉴얼처럼 정밀한 컨텍스트가 요구되는 기업용 지식 베이스 구축에 즉시 투입 가능한 실무형 구조를 갖췄습니다. 만약 포크(Fork)한다면 특정 산업군에 특화된 전용 문서 파서를 추가하거나, Go 언어의 효율성을 극대화하여 리소스가 제한된 환경에서도 동작하는 경량형 엣지 RAG 인프라로 확장해볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/Panniantong/Agent-Reach" target="_blank">Panniantong/Agent-Reach</a> <span class="chg up">▲2</span> <span class="meta">🔁 3일 연속</span></div>
+                <div class="meta">Python · ⭐ 130,173 · 🍴 11,688 · 오늘 +1,682 · 🤖 실무 특화 AI 에이전트</div>
+                <div class="orig">원문: Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</div>
+                <div><span class="label">🎯 요약:</span> 트위터, 레딧 SNS 데이터를 API 비용 없이 CLI로 수집해 AI 에이전트용 실시간 정보를 공급하는 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 고가 API 없이 트위터, 레딧 등 SNS를 LLM이 직접 검색·수집해 비용을 줄이고 실시간 웹 에이전트 구현 진입장벽 제거함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Agent-Reach는 유료 API 사용이 어려운 트위터, 소홍서 등 폐쇄적인 소셜 플랫폼의 데이터를 CLI 환경에서 무료로 조회하여 LLM 에이전트의 지식 범위를 실시간 웹으로 확장합니다. 별도의 인증 키 없이도 검색 및 게시글 읽기가 가능해, 최신 트렌드를 반영한 소셜 미디어 분석기나 자동 뉴스레터 작성 봇 개발에 즉시 투입할 수 있습니다. 특히 유튜브와 빌리빌리 같은 영상 플랫폼 정보까지 통합 지원하므로 다국적 시장 조사나 여론 모니터링 자동화에 강점이 있습니다. 이 오픈소스를 포크하여 특정 산업군에 특화된 RAG 데이터 파이프라인으로 고도화하거나, 멀티모달 모델과 결합해 영상/이미지 맥락까지 파악하는 지능형 분석 에이전트로 발전시킬 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Shell · ⭐ 360,690 · 🍴 30,525 · 오늘 +1,073 · 🛠️ AI 기반 개발 및 창작 도구</div>
+                <div class="orig">원문: Skills for Real Engineers. Straight from my .agents directory.</div>
+                <div><span class="label">🎯 요약:</span> LLM 에이전트가 코드 탐색과 편집 시 활용할 셸 기반 스킬셋으로 고도화된 컨텍스트 제어 및 실무 자동화 기능을 제공하는 도구임.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Cursor, Windsurf 등 AI IDE 내 에이전트에 정교한 파일 편집 및 코드 검색 기능을 이식해 복잡한 리팩토링 시의 환각 현상을 억제함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>AI 에이전트가 대규모 프로젝트에서 컨텍스트를 잃거나 잘못된 코드를 생성하는 문제를 해결하기 위해 `ripgrep`과 연동된 정밀 검색 및 파일 수정용 셸 스크립트를 제공합니다. `.agents` 디렉토리 내의 스크립트를 에이전트가 직접 터미널에서 실행하게 유도하여, 단순 프롬프트를 넘어선 물리적인 시스템 조작 능력을 표준화하고 안정성을 높입니다. 실무에서는 반복적인 보일러플레이트 생성이나 전역 네이밍 변경 등의 작업에 즉시 투입 가능하며, 포크 시 사내 고유의 배포 프로세스나 API 규격 검수용 전용 스킬셋으로 확장 개발하기에 적합합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/pbakaus/impeccable" target="_blank">pbakaus/impeccable</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Rust · ⭐ 132,952 · 🍴 8,146 · 오늘 +528 · 🛠️ AI 기반 개발 및 창작 도구</div>
+                <div class="orig">원문: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</div>
+                <div><span class="label">🎯 요약:</span> 코딩 에이전트용 Rust 기반 디자인 어휘셋으로 AI 슬롭 차단 및 정교한 코드 교정과 감사를 통해 고품질 결과물 생성을 지원함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM의 무성의한 코드를 방지하려 디자인 시스템 개념을 도입하고 Rust로 에이전트 출력의 일관성과 정교한 제어력을 확보한 신선한 방식임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>LLM 기반 코딩 에이전트가 생성하는 동작만 하고 품질은 낮은 &#x27;AI 슬롭(slop)&#x27; 문제를 해결하기 위해, 디자인 시스템의 문법을 코드 생성 제어에 이식했습니다. Rust로 구현된 이 도구는 단순 프롬프팅을 넘어 &#x27;polish&#x27;, &#x27;critique&#x27;, &#x27;audit&#x27; 등 정교하게 정의된 디자인 어휘셋을 통해 AI의 출력 단계를 세밀하게 조율하고 검증합니다. 실무에서는 에이전트가 작성한 코드를 배포하기 전 품질 게이트웨이로 활용하거나, 복잡한 리팩토링 과정에서 일관된 스타일 가이드를 강제하는 용도로 적합합니다. 포크 시에는 특정 도메인(예: 보안 강화, 임베디드 최적화)에 특화된 어휘 체계를 구축하여 산업별 맞춤형 고성능 코딩 에이전트로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/HeyPuter/everything" target="_blank">HeyPuter/everything</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">JavaScript · ⭐ 17,346 · 🍴 1,671 · 오늘 +865 · 🏗️ 지능형 데이터 및 시스템 인프라</div>
+                <div class="orig">원문: We&#x27;re rebuilding and open-sourcing the world’s software from scratch.</div>
+                <div><span class="label">🎯 요약:</span> 전 세계 모든 SW를 바닥부터 OSS화하는 시도로 JS 기반 클라우드 OS용 핵심 앱 및 웹 유틸리티를 네이티브 환경 수준으로 재구축함.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 독점 SW 대체용 완전 OSS 생태계 구축 및 JS 기반 클라우드 OS용 고성능 웹 앱 개발 로드맵과 웹 네이티브 높은 이식성.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 특정 기업에 종속된 독점 소프트웨어 환경을 벗어나, 누구나 어디서든 접근 가능한 웹 기반의 완전 오픈소스 OS 생태계를 구축하는 것을 목표로 합니다. 바닐라 JavaScript를 극한으로 활용해 파일 관리자, 텍스트 에디터, 터미널 등 데스크톱 수준의 성능을 내는 핵심 웹 앱들을 제로 베이스에서 구현합니다. 실무에서는 저사양 기기용 클라우드 워크스테이션 구축이나 웹 서비스 내 임베디드 데스크톱 환경 구현에 활용할 수 있습니다. 포크(Fork)를 통해 의료나 금융 등 보안이 중요한 특정 산업군 전용 클라우드 OS로 커스텀하거나, 초경량 웹 기반 키오스크 시스템을 개발하는 아이디어를 실현할 수 있습니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
