@@ -1,0 +1,123 @@
+
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.7; padding: 20px; color: #333; background-color: #f9f9f9; }
+            .container { max-width: 850px; margin: auto; background: #fff; border: 1px solid #e1e4e8; padding: 30px; border-radius: 12px; }
+            h1 { color: #24292e; border-bottom: 2px solid #eaecef; padding-bottom: 10px; margin-top: 0; }
+            a { color: #0366d6; text-decoration: none; }
+            .meta { color: #57606a; font-size: 0.85em; font-weight: normal; }
+            .overview { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin: 14px 0; }
+            .chg { white-space: nowrap; font-weight: bold; }
+            .chg.new { color: #9a6700; }
+            .chg.up { color: #1a7f37; }
+            .chg.down { color: #cf222e; }
+            .item { padding: 18px 0; border-bottom: 1px solid #eaecef; }
+            .item-title { font-weight: bold; font-size: 1.15em; }
+            .orig { color: #888; font-size: 0.82em; font-style: italic; margin: 4px 0 8px; }
+            .label { font-weight: bold; }
+            .detail { background: #f6f8fa; border-left: 4px solid #0969da; padding: 10px 14px; margin-top: 8px; font-size: 0.95em; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>📖 GitHub Trending 상세 리포트 (2027-01-02)</h1>
+    
+            <div class="overview">💬 <strong>오늘의 흐름:</strong> AI 에이전트 인프라 확산과 더불어 보안 자동화 및 저수준 시스템 혁신이 조화를 이루는 흐름입니다.</div>
+        
+            <div class="item">
+                <div class="item-title">#1 <a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank">physicsdolphin/nv-uefi-unlocker</a> <span class="chg up">▲9</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Rust · ⭐ 9,426 · 🍴 638 · 오늘 +1,568 · ⚙️ 시스템 및 서버 유틸리티</div>
+                <div class="orig">원문: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</div>
+                <div><span class="label">🎯 요약:</span> Rust 기반 NVIDIA GPU용 UEFI 언락커로 Re-size BAR 및 GPC/TPC 성능 제한 해제 지원 및 RTX 20/30/40 시리즈 OS 제약 없는 성능 최적화용</div>
+                <div><span class="label">🔥 흥미 포인트:</span> UEFI 단에서 SEC2 공격 및 PLM 페이로드로 GPU 하드웨어 잠금 해제 및 제조사 제한 우회 성능 극대화와 Rust 기반 시스템 프로그래밍 구현 방식에 대한 높은 관심</div>
+                <div class="detail"><span class="label">📖 상세</span><br>제조사가 인위적으로 제한한 NVIDIA GPU의 GPC/TPC 유닛과 Re-size BAR 기능을 UEFI 프리 드라이버 단계에서 SEC2 스크러버 및 PLM 공격 기법을 통해 강제로 해제합니다. Rust로 작성된 이 툴은 Windows, Linux뿐만 아니라 GPU 호환성이 까다로운 Hackintosh 환경에서도 RTX 20/30/40 시리즈의 잠재 성능을 온전히 끌어낼 수 있도록 돕습니다. OS 드라이버 로드 전 단계에서 펌웨어 보안(FWSEC/WPR2)을 우회하는 정교한 부트로더 주입 방식을 채택하여 소프트웨어 레이어의 제약을 근본적으로 해결했습니다. 실무적으로는 딥러닝 연산용 워크스테이션의 자원 극대화나 레거시 하드웨어 최적화에 활용 가능하며, 포크 시 특정 아키텍처 전용 전력 제한 해제나 시스템 보안 취약점 분석 도구로 파생할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#2 <a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills</a> <span class="meta">🔁 4일 연속</span></div>
+                <div class="meta">Shell · ⭐ 364,722 · 🍴 30,843 · 오늘 +1,052 · 🤖 AI 및 데이터 인프라</div>
+                <div class="orig">원문: Skills for Real Engineers. Straight from my .agents directory.</div>
+                <div><span class="label">🎯 요약:</span> Matt Pocock의 실제 작업용 AI 에이전트 스킬셋으로 쉘 기반 LLM 연동을 통해 개발 워크플로우를 최적화하는 도구 및 프롬프트 모음.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> 범용 LLM을 특정 태스크 전용 에이전트로 변환하는 Matt Pocock의 노하우를 공유해 CLI 기반의 실전 엔지니어링 자동화 구현을 지원함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 LLM이 단순한 대화형 인터페이스를 넘어 특정 엔지니어링 과업을 완수하도록 돕는 정교한 프롬프트 및 도구 정의서 모음입니다. 각 스킬은 에이전트가 코드 베이스를 분석하고 리팩토링이나 테스트 코드를 자동 생성할 때 참조하는 &#x27;전문 지식 모듈&#x27; 역할을 수행합니다. 실무에서는 Cursor나 Claude Desktop 등 에이전트 기반 IDE에 이 스킬셋을 주입하여 시니어 개발자의 코딩 컨벤션을 즉각 적용하거나 복잡한 타입 정의를 자동화하는 용도로 활용할 수 있습니다. 포크 시 사내 전용 프레임워크 규칙을 추가하거나 레거시 코드 마이그레이션을 전담하는 맞춤형 AI 에이전트로 파생 개발하기에 적합합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#3 <a href="https://github.com/firecrawl/firecrawl" target="_blank">firecrawl/firecrawl</a> <span class="chg up">▲3</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">TypeScript · ⭐ 228,272 · 🍴 11,921 · 오늘 +912 · 🤖 AI 및 데이터 인프라</div>
+                <div class="orig">원문: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</div>
+                <div><span class="label">🎯 요약:</span> 웹사이트를 LLM용 Markdown으로 변환해 AI 에이전트에 공급하는 인프라로 정제 데이터 추출 및 RAG 최적화 API</div>
+                <div><span class="label">🔥 흥미 포인트:</span> JS 렌더링과 프록시 우회를 자동화해 LLM용 고품질 데이터를 API로 즉시 확보하는 기술적 편의성 및 웹 인덱싱 접근성 강화로 큰 주목을 받음.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>웹 스크래핑 시 발생하는 복잡한 JS 렌더링, 프록시 설정, 불필요한 HTML 태그 제거 과정을 자동화하여 AI가 즉시 이해할 수 있는 클린 마크다운 데이터를 반환합니다. 단순한 크롤러를 넘어 LLM의 외부 지식 접근(RAG)을 위한 핵심 파이프라인 역할을 수행하며, Alexandria 라이브러리와 연동해 방대한 웹 아카이브 데이터를 에이전트가 탐색하게 합니다. 실무에서는 특정 산업군 뉴스 모니터링이나 경쟁사 가격 분석 봇 구축에 활용될 수 있으며, 프로젝트 포크 시 특정 도메인에 특화된 수직적 검색 엔진이나 실시간 팩트 체크 도구로 확장이 가능합니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#4 <a href="https://github.com/t8y2/motty" target="_blank">t8y2/motty</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Go · ⭐ 6,867 · 🍴 623 · 오늘 +160 · ⚙️ 시스템 및 서버 유틸리티</div>
+                <div class="orig">원문: SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</div>
+                <div><span class="label">🎯 요약:</span> SSH, SFTP, VNC/RDP, 포트 포워딩에 AI 비서 및 MCP를 통합한 Go 기반 네이티브 데스크톱 앱으로 웹뷰 없는 고성능 서버 관리 환경 지원함</div>
+                <div><span class="label">🔥 흥미 포인트:</span> AI 비서와 MCP를 터미널/VNC와 결합해 복잡한 인프라 제어를 자동화하고, 웹뷰 없는 순수 네이티브 성능과 Docker 기반 브라우저 접속 환경을 동시 지원함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>서버 관리용 SSH/SFTP부터 GUI 원격 접속용 VNC/RDP까지 단일 네이티브 윈도우에서 관리하며, MCP(Model Context Protocol)를 통해 LLM이 서버 환경을 직접 이해하고 제어하도록 설계되었습니다. Electron 기반 도구의 고질적인 메모리 점유율 문제를 Go 네이티브 구현으로 해결했으며, Docker를 통해 환경 제약 없이 웹 브라우저에서도 동일한 기능을 사용할 수 있는 유연성을 갖췄습니다. 실무에서는 복잡한 포트 포워딩 설정 관리나 AI를 활용한 장애 복구 스크립트 실행에 유용하며, 포크(Fork) 시 특정 클라우드 SDK를 MCP 서버로 연동해 멀티 클라우드 통합 관리 전용 에이전트로 확장하기 좋습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#5 <a href="https://github.com/AlexsJones/llmfit" target="_blank">AlexsJones/llmfit</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Rust · ⭐ 42,445 · 🍴 2,810 · 오늘 +37 · 🤖 AI 및 데이터 인프라</div>
+                <div class="orig">원문: Hundreds of models &amp; providers. One command to find what runs on your hardware.</div>
+                <div><span class="label">🎯 요약:</span> 로컬 GPU/RAM 사양 분석 기반 최적 LLM 구동 여부 판별 CLI. Rust 기반, 수백 개 모델 및 Ollama 지원</div>
+                <div><span class="label">🔥 흥미 포인트:</span> VRAM 부족에 따른 LLM 실행 오류 사전 방지. 양자화 수준별 메모리 점유율 정밀 계산 및 하드웨어 기반 모델 탐색 비용 절감</div>
+                <div class="detail"><span class="label">📖 상세</span><br>사용자의 GPU VRAM 및 시스템 RAM 사양을 실시간 분석하여, HuggingFace나 Ollama의 수많은 LLM 중 실제 구동 가능한 모델 리스트를 즉시 필터링해 줍니다. 특히 7B에서 70B급 모델의 FP16, Q4_K_M 등 다양한 양자화 설정별 예상 메모리 요구량을 구체적 수치로 제시하여 시행착오 없는 로컬 AI 환경 구축을 돕습니다. CI/CD 파이프라인에 통합해 배포 서버 사양에 맞는 최적 모델을 자동 선택하거나, 모델 서빙 플랫폼의 리소스 할당 최적화 엔진으로 활용 가능합니다. 다중 GPU 분산 처리(Sharding) 시 필요한 최소 사양을 계산하는 시뮬레이터 기능을 추가해 엔터프라이즈급 인프라 설계 도구로 확장해 볼 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#6 <a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank">OpenBMB/MiniCPM-o</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Python · ⭐ 28,348 · 🍴 2,228 · 오늘 +365 · 🤖 AI 및 데이터 인프라</div>
+                <div class="orig">원문: See, listen, and speak while thinking and acting.</div>
+                <div><span class="label">🎯 요약:</span> 시각·청각·언어 통합 및 실시간 상호작용을 지원하며 엣지 기기에서 구동 가능한 저지연 엔드투엔드 멀티모달 Omni LLM 오픈소스 프로젝트임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> GPT-4o급 기능을 2.6B 규모로 구현해 모바일 VRAM 환경에서도 지연 없는 음성·비전 추론 및 복합 Task 수행이 가능한 압도적 효율성에 주목함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>MiniCPM-o는 별도의 모듈을 연결하는 기존 방식 대신 시각(SigLIP), 청각(Whisper 기반), 언어 모델을 단일 아키텍처로 통합해 데이터 손실 없는 실시간 엔드투엔드 추론을 실현합니다. 2.6B 수준의 경량 파라미터로 설계되어 스마트폰이나 엣지 컴퓨팅 환경에서도 끊김 없는 음성 대화와 실시간 영상 분석 기반의 행동 제어가 가능합니다. 실무에서는 시각 장애인용 실시간 주변 환경 안내 서비스, 저지연 스마트 가전 제어 UI, 로봇의 시각-행동(Vision-to-Action) 최적화 등에 즉시 적용할 수 있습니다. 프로젝트를 포크한다면 특정 산업 현장의 폐쇄회로(CCTV) 분석이나 의료용 음성-영상 복합 진단 보조 도구로 파인튜닝하여 특수 목적용 온디바이스 AI를 구축하기에 최적입니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#7 <a href="https://github.com/KeygraphHQ/shannon" target="_blank">KeygraphHQ/shannon</a> <span class="chg down">▼4</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">TypeScript · ⭐ 56,420 · 🍴 6,652 · 오늘 +450 · 🛡️ 보안 및 정보 분석</div>
+                <div class="orig">원문: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</div>
+                <div><span class="label">🎯 요약:</span> 소스 분석과 익스플로잇 실행으로 보안 결함을 배포 전 입증하는 TypeScript 기반 웹·API 전용 AI 침투 테스트 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> LLM의 코드 맥락 파악과 페이로드 전송으로 오탐 없이 취약점을 입증하는 보안 자동화 도구. CI/CD 연동으로 배포 전 치명적 결함 차단 및 비용 절감함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Shannon은 기존 정적 분석 도구(SAST)의 한계를 넘어, LLM이 소스 코드의 로직을 이해하고 잠재적인 SQL Injection이나 권한 우회 등의 공격 시나리오를 직접 설계합니다. 분석에 그치지 않고 격리된 환경에서 실제 HTTP 요청을 생성해 취약점의 실존 여부를 증명하므로, 보안 담당자가 수동으로 오탐을 걸러내는 시간을 획기적으로 단축합니다. 실무에서는 스테이징 환경의 CI 파이프라인에 통합하여 보안 전문가 없이도 프로덕션 배포 전 치명적인 보안 결함을 사전에 필터링하는 용도로 활용하기 적합합니다. 프로젝트를 포크한다면 특정 프레임워크(Next.js, FastAPI 등) 전용 공격 벡터를 추가하거나, 탐지된 취약점에 대한 패치 코드를 LLM이 자동 생성하는 기능을 결합해 파생 도구를 만들 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#8 <a href="https://github.com/soxoj/maigret" target="_blank">soxoj/maigret</a> <span class="chg down">▼3</span> <span class="meta">🔁 2일 연속</span></div>
+                <div class="meta">Python · ⭐ 43,694 · 🍴 3,629 · 오늘 +683 · 🛡️ 보안 및 정보 분석</div>
+                <div class="orig">원문: 🕵️‍♂️ Collect a dossier on a person by username from 30K websites</div>
+                <div><span class="label">🎯 요약:</span> 3만 개 이상의 사이트 내 ID 활동을 추적해 개인별 정보를 보고서화하는 파이썬 기반 OSINT CLI 도구</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Sherlock 대비 100배 많은 3만 개 사이트 지원 및 프로필 연동, 소셜 그래프 가시화로 OSINT 분석 효율 극대화함</div>
+                <div class="detail"><span class="label">📖 상세</span><br>Maigret는 전 세계 3만 개 이상의 웹 플랫폼을 자동 전수 조사하여 특정 사용자 ID와 연결된 계정 정보, 실명, 위치 등 디지털 흔적을 수집합니다. 기존 도구와 달리 데이터 재귀 검색(Recursive search)을 지원해 발견된 추가 ID로 추적 범위를 확장하며, 수집된 정보를 바탕으로 소셜 네트워크 그래프와 HTML/PDF 리포트를 자동 생성합니다. 수사 기관의 디지털 포렌식이나 기업의 채용 전 평판 조회에 즉시 활용 가능하며, 포크 시 LLM을 결합한 실시간 사용자 페르소나 분석기나 부정 결제 방지 엔진으로 확장할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#9 <a href="https://github.com/google/osv-scanner" target="_blank">google/osv-scanner</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Go · ⭐ 12,596 · 🍴 977 · 오늘 +160 · 🛡️ 보안 및 정보 분석</div>
+                <div class="orig">원문: Vulnerability scanner written in Go which uses the data provided by https://osv.dev</div>
+                <div><span class="label">🎯 요약:</span> 구글 배포 Go 기반 OSS 취약점 스캐너로 osv.dev DB를 활용해 의존성 내 보안 결함을 정밀 탐지함.</div>
+                <div><span class="label">🔥 흥미 포인트:</span> OSS 공급망 보안용 도구로 SBOM 및 락파일 내 취약점을 OSV DB로 정밀 대조하며 CI/CD 자동화와 멀티 언어 환경 지원 및 높은 정확도 제공함.</div>
+                <div class="detail"><span class="label">📖 상세</span><br>이 프로젝트는 프로젝트 내 매니페스트(lockfile)나 SBOM 파일을 스캔하여 수만 개의 오픈소스 프로젝트에서 수집된 대규모 취약점 데이터베이스(OSV.dev)와 대조해 보안 위협을 식별합니다. Go, Node.js, Python 등 주요 언어의 패키지 매니저를 지원하며, GitHub Actions와 연동하여 배포 전 단계에서 알려진 취약점(CVE) 유입을 원천 차단하는 DevSecOps 실무에 즉시 활용 가능합니다. 프로젝트를 포크하여 사내 라이브러리 전용 취약점 DB를 통합하거나, 탐지된 결함에 대해 LLM을 활용한 자동 패치 및 버전 업그레이드 PR 생성 기능을 추가해 보안 운영을 자동화할 수 있습니다.</div>
+            </div>
+        
+            <div class="item">
+                <div class="item-title">#10 <a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">LadybirdBrowser/ladybird</a> <span class="chg new">🆕 NEW</span></div>
+                <div class="meta">Rust · ⭐ 73,586 · 🍴 3,562 · 오늘 +168 · ⚙️ 시스템 및 서버 유틸리티</div>
+                <div class="orig">원문: Truly independent web browser</div>
+                <div><span class="label">🎯 요약:</span> 기존 Chromium/WebKit 배제, Rust 기반 밑바닥부터 직접 설계 및 구현한 독자 브라우저 엔진임</div>
+                <div><span class="label">🔥 흥미 포인트:</span> Big Tech 브라우저 독점 탈피 및 Rust 활용 Memory Safety 강화, 독립적 렌더링 엔진 구축 과정에 대한 기대임</div>
+                <div class="detail"><span class="label">📖 상세</span><br>구글이나 애플의 기존 엔진을 재사용하지 않고 LibWeb 엔진과 LibJS 자바스크립트 엔진까지 직접 구축하여 웹 생태계의 독립성을 추구합니다. 최근 C++에서 Rust로의 언어 전환을 발표하며 메모리 취약점 문제를 원천 차단하고 시스템 프로그래밍의 안정성을 극대화하는 아키텍처 개선에 집중하고 있습니다. 기업의 보안 정책에 최적화된 내부망 전용 샌드박스 브라우저를 개발하거나, 불필요한 추적 코드가 완전히 제거된 임베디드 환경용 초경량 웹 뷰 엔진으로 포크하여 활용할 수 있습니다.</div>
+            </div>
+        
+            <p style="text-align: center; color: #888; font-size: 0.8em; margin-top: 30px;">본 리포트는 GitHub Actions와 AI API를 통해 자동 생성되었습니다.</p>
+        </div>
+    </body>
+    </html>
+    
